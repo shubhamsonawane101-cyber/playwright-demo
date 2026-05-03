@@ -1,0 +1,55 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.tutorialspoint.com
+      - img [ref=e6]
+    - heading "Selenium - Automation Practice Form" [level=1] [ref=e25]
+    - link "Selenium Tutorial" [ref=e27] [cursor=pointer]:
+      - /url: /selenium/index.htm
+      - img [ref=e28]
+      - text: Selenium Tutorial
+  - main [ref=e30]:
+    - generic [ref=e32]:
+      - generic [ref=e34]:
+        - heading "Elements" [level=2] [ref=e36]:
+          - button "Elements" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - text: Elements
+        - heading "Forms" [level=2] [ref=e41]:
+          - button "Forms" [ref=e42] [cursor=pointer]:
+            - img [ref=e43]
+            - text: Forms
+        - heading "Alerts, Frames & Windows" [level=2] [ref=e46]:
+          - button "Alerts, Frames & Windows" [ref=e47] [cursor=pointer]:
+            - img [ref=e48]
+            - text: Alerts, Frames & Windows
+        - heading "Widgets" [level=2] [ref=e51]:
+          - button "Widgets" [ref=e52] [cursor=pointer]:
+            - img [ref=e53]
+            - text: Widgets
+        - heading "Interaction" [level=2] [ref=e56]:
+          - button "Interaction" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - text: Interaction
+      - generic [ref=e60]:
+        - heading "Nested Frames" [level=1] [ref=e61]
+        - paragraph [ref=e62]: Sample Nested Iframe page. There are nested iframes in this page. Use browser inspecter or firebug to check out the HTML source. In total you can switch between the parent frame and the nested child frame.
+        - iframe [ref=e63]: <iframe srcdoc="<p>Child Iframe</p>" width="200" height="200" id="frame2" name="frame2">:
+          - generic [active] [ref=f1e1]:
+            - banner [ref=f1e3]:
+              - link [ref=f1e5] [cursor=pointer]:
+                - /url: https://www.tutorialspoint.com
+                - img [ref=f1e6]
+              - heading "Selenium - Automation Practice Form" [level=1] [ref=f1e25]
+              - link "Selenium Tutorial" [ref=f1e27] [cursor=pointer]:
+                - /url: /selenium/index.htm
+                - img [ref=f1e28]
+                - text: Selenium Tutorial
+            - main [ref=f1e30]:
+              - generic [ref=f1e32]:
+                - heading "New Tab" [level=1] [ref=f1e33]
+                - text: Sample New Tab
+```

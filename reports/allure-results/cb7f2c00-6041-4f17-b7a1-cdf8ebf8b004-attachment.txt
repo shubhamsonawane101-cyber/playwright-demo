@@ -1,0 +1,19 @@
+RequestBody is {
+  firstname: 'Shubham',
+  lastname: 'Sanford',
+  totalprice: 96,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Lunch'
+}
+ResponseBody is {
+  bookingid: 2491,
+  booking: {
+    firstname: 'Shubham',
+    lastname: 'Sanford',
+    totalprice: 96,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Lunch'
+  }
+}

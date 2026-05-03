@@ -1,0 +1,94 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - dialog "🍪 We use cookies" [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - heading "🍪 We use cookies" [level=3] [ref=e9]
+        - paragraph [ref=e10]: This website uses cookies to ensure you get the best experience. We only use essential cookies for website functionality and analytics to help us improve our services.
+      - generic [ref=e11]:
+        - button "Accept All" [ref=e12] [cursor=pointer]
+        - button "Reject Non-Essential" [ref=e13] [cursor=pointer]
+    - generic [ref=e14]:
+      - paragraph [ref=e15]: Accept all cookies including analytics
+      - paragraph [ref=e16]: Only accept essential cookies for website functionality
+  - banner [ref=e17]:
+    - generic [ref=e18]:
+      - img "Zenetra" [ref=e19] [cursor=pointer]
+      - navigation "Primary navigation" [ref=e20]:
+        - menubar [ref=e21]:
+          - listitem [ref=e22]:
+            - link "Home" [ref=e23] [cursor=pointer]:
+              - /url: /
+          - menuitem "Training" [ref=e24] [cursor=pointer]:
+            - text: Training
+            - generic [ref=e25]: ▼
+          - menuitem "Services" [ref=e26] [cursor=pointer]:
+            - text: Services
+            - generic [ref=e27]: ▼
+          - listitem [ref=e28]:
+            - link "Blog" [ref=e29] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e30]:
+            - link "Contact Us" [ref=e31] [cursor=pointer]:
+              - /url: /contact-us
+  - main [ref=e32]
+  - contentinfo [ref=e33]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - heading "About Us" [level=3] [ref=e37]
+          - paragraph [ref=e38]: We are a leading IT services company specializing in Project Development, Online Training, Workshops, and Project Support. Empowering businesses and individuals with innovative solutions and expert guidance.
+        - generic [ref=e39]:
+          - heading "Quick Links" [level=3] [ref=e40]
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - link "Home" [ref=e43] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e44]:
+              - link "Training" [ref=e45] [cursor=pointer]:
+                - /url: /courses
+            - listitem [ref=e46]:
+              - link "Services" [ref=e47] [cursor=pointer]:
+                - /url: /services
+            - listitem [ref=e48]:
+              - link "Blog" [ref=e49] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e50]:
+              - link "Contact" [ref=e51] [cursor=pointer]:
+                - /url: /contact-us
+        - generic [ref=e52]:
+          - heading "Contact Info" [level=3] [ref=e53]
+          - list [ref=e54]:
+            - listitem [ref=e55]:
+              - generic [ref=e56]: 📧
+              - link "contactus@zenetratechnologies.com" [ref=e57] [cursor=pointer]:
+                - /url: mailto:contactus@zenetratechnologies.com
+            - listitem [ref=e58]:
+              - generic [ref=e59]: 📞
+              - generic [ref=e60]: +91-9175833822
+            - listitem [ref=e61]:
+              - generic [ref=e62]: 📞
+              - generic [ref=e63]: +91-9175833622
+        - generic [ref=e64]:
+          - heading "Social" [level=3] [ref=e65]
+          - generic [ref=e66]:
+            - link "LinkedIn" [ref=e67] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e68]
+            - link "GitHub" [ref=e70] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e71]
+      - generic [ref=e74]:
+        - text: ©
+        - text: Zenetra Technology. All rights reserved.
+```

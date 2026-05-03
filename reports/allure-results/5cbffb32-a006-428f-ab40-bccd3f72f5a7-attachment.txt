@@ -1,0 +1,12 @@
+{ token: 'cb2738d149e4967' }
+{
+  bookingid: 998,
+  booking: {
+    firstname: 'Fredy',
+    lastname: 'Strosin',
+    totalprice: 133,
+    depositpaid: true,
+    bookingdates: { checkin: '0NaN-aN-aN', checkout: '0NaN-aN-aN' },
+    additionalneeds: 'Breakfast'
+  }
+}

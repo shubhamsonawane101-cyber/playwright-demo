@@ -1,0 +1,12 @@
+{ token: 'a7b552ea048db17' }
+{
+  bookingid: 1593,
+  booking: {
+    firstname: 'Norma',
+    lastname: 'Franecki',
+    totalprice: 253,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-03-07', checkout: '2026-03-14' },
+    additionalneeds: 'Dinner'
+  }
+}

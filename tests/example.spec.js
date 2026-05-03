@@ -2,21 +2,21 @@
 import { test, expect } from '@playwright/test';
 
 
-test.beforeAll(async () => {
-  console.log('This runs before all tests');
-});
+// test.beforeAll(async () => {
+//   console.log('This runs before all tests');
+// });
 
-test.afterAll(async () => {
-  console.log('This runs after all tests');
-});   
+// test.afterAll(async () => {
+//   console.log('This runs after all tests');
+// });   
 
-test.beforeEach(async () => {
-  console.log('This runs before each test');
-});
+// test.beforeEach(async () => {
+//   console.log('This runs before each test');
+// });
 
-test.afterEach(async () => {
-  console.log('This runs after each test');
-});
+// test.afterEach(async () => {
+//   console.log('This runs after each test');
+// });
 
 test('has title', async ({ page }) => {
  await page.goto('https://playwright.dev/');

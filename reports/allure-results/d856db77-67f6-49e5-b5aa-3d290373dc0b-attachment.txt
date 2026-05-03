@@ -1,0 +1,12 @@
+{ token: 'db3c3ab537ea106' }
+{
+  bookingid: 2043,
+  booking: {
+    firstname: 'Dillan',
+    lastname: 'Kozey',
+    totalprice: 248,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-03-07', checkout: '2026-03-14' },
+    additionalneeds: 'Breakfast'
+  }
+}

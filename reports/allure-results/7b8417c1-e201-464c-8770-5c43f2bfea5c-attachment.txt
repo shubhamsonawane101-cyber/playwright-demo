@@ -1,0 +1,9 @@
+Updating booking
+{
+  firstname: 'Angels',
+  lastname: 'Huel',
+  totalprice: 198,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-03-07', checkout: '2026-03-14' },
+  additionalneeds: 'Lunch'
+}

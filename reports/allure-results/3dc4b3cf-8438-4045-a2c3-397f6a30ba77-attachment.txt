@@ -1,0 +1,19 @@
+RequestBody is {
+  firstname: 'Valentin',
+  lastname: 'Lueilwitz',
+  totalprice: 42,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Breakfast'
+}
+ResponseBody is {
+  bookingid: 895,
+  booking: {
+    firstname: 'Valentin',
+    lastname: 'Lueilwitz',
+    totalprice: 42,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Breakfast'
+  }
+}

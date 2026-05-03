@@ -1,0 +1,9 @@
+{ token: 'abbbf22ee0933ba' }
+{
+  firstname: 'Ariane',
+  lastname: 'Labadie',
+  totalprice: 139,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Dinner'
+}

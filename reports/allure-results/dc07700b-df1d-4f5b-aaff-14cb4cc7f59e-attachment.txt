@@ -1,0 +1,2 @@
+Verifying deletion of booking
+Booking with ID 3775 not found, deletion verified.

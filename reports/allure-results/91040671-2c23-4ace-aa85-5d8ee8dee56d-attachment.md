@@ -1,0 +1,121 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - main [active] [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Professional automation testing environment for hands-on practice
+        - generic [ref=e14]:
+          - generic [ref=e15]: 10 Practice Modules
+          - generic [ref=e16]: Real-world Scenarios
+          - generic [ref=e17]: Industry Standards
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🏦
+          - generic [ref=e21]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e22]'
+            - paragraph [ref=e23]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e24] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e29]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e30]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 📊
+              - generic [ref=e33]: Grid Forms
+            - generic [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 📝
+              - generic [ref=e36]: Form Practice
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 🪟
+              - generic [ref=e39]: Modals
+            - generic [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 🖼️
+              - generic [ref=e42]: Frames
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 📋
+              - generic [ref=e45]: Smart Table
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47]: 📁
+              - generic [ref=e48]: File Ops
+            - generic [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: 🔗
+              - generic [ref=e51]: API Testing
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 🌐
+              - generic [ref=e54]: Network Internals
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: 🎨
+              - generic [ref=e57]: UI Elements
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59]: 👤
+              - generic [ref=e60]: Shadow DOM
+            - generic [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 🔐
+              - generic [ref=e63]: Authentication
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: ⏱️
+              - generic [ref=e66]: Auto Waiting
+            - generic [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: 🧠
+              - generic [ref=e69]: Quiz
+            - generic [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 🎭
+              - generic [ref=e72]: Dynamic UI
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 👥
+              - generic [ref=e75]: Role Access
+            - generic [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 🌍
+              - generic [ref=e78]: Localization
+            - generic [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: ♿
+              - generic [ref=e81]: Accessibility
+            - generic [ref=e82] [cursor=pointer]:
+              - generic [ref=e83]: 📸
+              - generic [ref=e84]: Visual Tests
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: ⚠️
+              - generic [ref=e87]: Error Handling
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - heading "🏠 Shadow DOM Testing" [level=2] [ref=e91]
+            - paragraph [ref=e92]: Learn how to test Shadow DOM elements with Playwright
+          - generic [ref=e93]:
+            - heading "Shadow DOM Button Test" [level=3] [ref=e94]
+            - paragraph [ref=e95]: Practice testing elements inside Shadow DOM
+            - generic [ref=e97]:
+              - button "Click Me" [ref=e100] [cursor=pointer]
+              - generic [ref=e101]:
+                - strong [ref=e102]: "Button Status:"
+                - text: Not clicked
+          - generic [ref=e103]:
+            - heading "Playwright Commands" [level=3] [ref=e104]
+            - paragraph [ref=e105]: Essential commands for Shadow DOM testing
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - heading "Basic Shadow DOM Selector" [level=4] [ref=e108]
+                - code [ref=e111]: // Click button inside shadow DOM await page.locator('#shadow-button-host').locator('button').click();
+              - generic [ref=e112]:
+                - heading "Alternative Piercing Syntax" [level=4] [ref=e113]
+                - code [ref=e116]: // Using piercing selector await page.locator('[data-testid="shadow-button-container"] >>> button').click();
+              - generic [ref=e117]:
+                - heading "Verify Shadow DOM Content" [level=4] [ref=e118]
+                - code [ref=e121]: // Check text inside shadow DOM await expect(page.locator('#shadow-button-host').locator('button')).toHaveText('Click Me');
+```

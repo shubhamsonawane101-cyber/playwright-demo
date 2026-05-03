@@ -1,0 +1,342 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - dialog "🍪 We use cookies" [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - heading "🍪 We use cookies" [level=3] [ref=e9]
+        - paragraph [ref=e10]: This website uses cookies to ensure you get the best experience. We only use essential cookies for website functionality and analytics to help us improve our services.
+      - generic [ref=e11]:
+        - button "Accept All" [ref=e12] [cursor=pointer]
+        - button "Reject Non-Essential" [ref=e13] [cursor=pointer]
+    - generic [ref=e14]:
+      - paragraph [ref=e15]: Accept all cookies including analytics
+      - paragraph [ref=e16]: Only accept essential cookies for website functionality
+  - main [active] [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e22]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e23]
+        - paragraph [ref=e24]: Professional automation testing environment for hands-on practice
+        - generic [ref=e25]:
+          - generic [ref=e26]: 10 Practice Modules
+          - generic [ref=e27]: Real-world Scenarios
+          - generic [ref=e28]: Industry Standards
+        - generic [ref=e30]:
+          - generic [ref=e31]: 🏦
+          - generic [ref=e32]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e33]'
+            - paragraph [ref=e34]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e35] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e40]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e41]:
+            - generic [ref=e42] [cursor=pointer]:
+              - generic [ref=e43]: 📊
+              - generic [ref=e44]: Grid Forms
+            - generic [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: 📝
+              - generic [ref=e47]: Form Practice
+            - generic [ref=e48] [cursor=pointer]:
+              - generic [ref=e49]: 🪟
+              - generic [ref=e50]: Modals
+            - generic [ref=e51] [cursor=pointer]:
+              - generic [ref=e52]: 🖼️
+              - generic [ref=e53]: Frames
+            - generic [ref=e54] [cursor=pointer]:
+              - generic [ref=e55]: 📋
+              - generic [ref=e56]: Smart Table
+            - generic [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: 📁
+              - generic [ref=e59]: File Ops
+            - generic [ref=e60] [cursor=pointer]:
+              - generic [ref=e61]: 🔗
+              - generic [ref=e62]: API Testing
+            - generic [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: 🌐
+              - generic [ref=e65]: Network Internals
+            - generic [ref=e66] [cursor=pointer]:
+              - generic [ref=e67]: 🎨
+              - generic [ref=e68]: UI Elements
+            - generic [ref=e69] [cursor=pointer]:
+              - generic [ref=e70]: 👤
+              - generic [ref=e71]: Shadow DOM
+            - generic [ref=e72] [cursor=pointer]:
+              - generic [ref=e73]: 🔐
+              - generic [ref=e74]: Authentication
+            - generic [ref=e75] [cursor=pointer]:
+              - generic [ref=e76]: ⏱️
+              - generic [ref=e77]: Auto Waiting
+            - generic [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]: 🧠
+              - generic [ref=e80]: Quiz
+            - generic [ref=e81] [cursor=pointer]:
+              - generic [ref=e82]: 🎭
+              - generic [ref=e83]: Dynamic UI
+            - generic [ref=e84] [cursor=pointer]:
+              - generic [ref=e85]: 👥
+              - generic [ref=e86]: Role Access
+            - generic [ref=e87] [cursor=pointer]:
+              - generic [ref=e88]: 🌍
+              - generic [ref=e89]: Localization
+            - generic [ref=e90] [cursor=pointer]:
+              - generic [ref=e91]: ♿
+              - generic [ref=e92]: Accessibility
+            - generic [ref=e93] [cursor=pointer]:
+              - generic [ref=e94]: 📸
+              - generic [ref=e95]: Visual Tests
+            - generic [ref=e96] [cursor=pointer]:
+              - generic [ref=e97]: ⚠️
+              - generic [ref=e98]: Error Handling
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - heading "Grid Layout Form" [level=2] [ref=e101]
+            - paragraph [ref=e102]: Practice with complex grid-based form layouts and multiple field types.
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - generic [ref=e105]:
+                  - generic [ref=e106]: First Name *
+                  - textbox "First Name *" [ref=e107]:
+                    - /placeholder: Enter first name (letters only)
+                - generic [ref=e108]:
+                  - generic [ref=e109]: Last Name *
+                  - textbox "Last Name *" [ref=e110]:
+                    - /placeholder: Enter last name (letters only)
+              - generic [ref=e112]:
+                - generic [ref=e113]: Email *
+                - textbox "Email *" [ref=e114]:
+                  - /placeholder: Enter email address (e.g., user@example.com)
+              - generic [ref=e115]:
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Country *
+                  - combobox "Country *" [ref=e118]:
+                    - option "Select Country" [selected]
+                    - option "USA"
+                    - option "Canada"
+                    - option "India"
+                    - option "UK"
+                    - option "Australia"
+                    - option "Germany"
+                    - option "France"
+                    - option "Japan"
+                    - option "Brazil"
+                    - option "Mexico"
+                - generic [ref=e119]:
+                  - generic [ref=e120]: City *
+                  - combobox "City *" [ref=e121]:
+                    - option "Select City" [selected]
+                    - option "New York"
+                    - option "Toronto"
+                    - option "Mumbai"
+                    - option "London"
+                    - option "Sydney"
+                    - option "Berlin"
+                    - option "Paris"
+                    - option "Tokyo"
+                    - option "São Paulo"
+                    - option "Mexico City"
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - generic [ref=e124]: Job Role *
+                  - textbox "Job Role *" [ref=e125]:
+                    - /placeholder: e.g. Software Engineer
+                - generic [ref=e126]:
+                  - generic [ref=e127]: Experience *
+                  - combobox "Experience *" [ref=e128]:
+                    - option "Select Experience" [selected]
+                    - option "0-1 years"
+                    - option "2-5 years"
+                    - option "6-10 years"
+                    - option "10+ years"
+              - generic [ref=e129]:
+                - button "Submit" [ref=e130] [cursor=pointer]
+                - button "Clear" [ref=e131] [cursor=pointer]
+                - button "Fill Sample Data" [ref=e132] [cursor=pointer]
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - heading "🧪 Grid Layout Form - Testing Instructions" [level=3] [ref=e135]
+              - paragraph [ref=e136]: Comprehensive test scenarios for form validation and user interactions
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - text: ✅
+                  - heading "Positive Test Cases (Valid Data Entry)" [level=4] [ref=e140]
+                  - generic [ref=e141]: Test successful form completion scenarios
+                - generic [ref=e142]:
+                  - generic [ref=e143]:
+                    - 'heading "TC001: Valid Form Submission" [level=5] [ref=e144]'
+                    - generic [ref=e145]:
+                      - paragraph [ref=e146]:
+                        - strong [ref=e147]: "Objective:"
+                        - text: Verify successful form submission with all valid data
+                      - list [ref=e148]:
+                        - listitem [ref=e149]: "Enter valid first name: \"John\" (letters only)"
+                        - listitem [ref=e150]: "Enter valid last name: \"Doe\" (letters only)"
+                        - listitem [ref=e151]: "Enter valid email: \"john.doe@example.com\""
+                        - listitem [ref=e152]: "Select country from dropdown: \"USA\""
+                        - listitem [ref=e153]: "Select city from dropdown: \"New York\""
+                        - listitem [ref=e154]: "Select job role: \"Software Engineer\""
+                        - listitem [ref=e155]: "Select experience level: \"2-5 years\""
+                        - listitem [ref=e156]: Click Submit button
+                      - paragraph [ref=e157]:
+                        - strong [ref=e158]: "Expected Result:"
+                        - text: Form submits successfully, success message appears, green checkmarks show for all fields
+                  - generic [ref=e159]:
+                    - 'heading "TC002: Sample Data Auto-Fill" [level=5] [ref=e160]'
+                    - generic [ref=e161]:
+                      - paragraph [ref=e162]:
+                        - strong [ref=e163]: "Objective:"
+                        - text: Verify sample data populates all fields correctly
+                      - list [ref=e164]:
+                        - listitem [ref=e165]: Click "Fill Sample Data" button
+                        - listitem [ref=e166]: Verify all fields are populated with valid sample data
+                        - listitem [ref=e167]: Check that all validation indicators show green (valid state)
+                        - listitem [ref=e168]: Submit the form with sample data
+                      - paragraph [ref=e169]:
+                        - strong [ref=e170]: "Expected Result:"
+                        - text: All fields filled with valid data, form submits successfully
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - text: ❌
+                  - heading "Negative Test Cases (Invalid Data Entry)" [level=4] [ref=e173]
+                  - generic [ref=e174]: Test form validation and error handling
+                - generic [ref=e175]:
+                  - generic [ref=e176]:
+                    - 'heading "TC003: Required Field Validation" [level=5] [ref=e177]'
+                    - generic [ref=e178]:
+                      - paragraph [ref=e179]:
+                        - strong [ref=e180]: "Objective:"
+                        - text: Verify required field validation prevents submission
+                      - list [ref=e181]:
+                        - listitem [ref=e182]: Leave First Name field empty, enter other valid data
+                        - listitem [ref=e183]: Click Submit button
+                        - listitem [ref=e184]: "Verify error message: \"First Name is required\""
+                        - listitem [ref=e185]: Repeat for each required field individually
+                      - paragraph [ref=e186]:
+                        - strong [ref=e187]: "Expected Result:"
+                        - text: Form doesn't submit, specific error messages shown, red border on invalid fields
+                  - generic [ref=e188]:
+                    - 'heading "TC004: Name Field Character Validation" [level=5] [ref=e189]'
+                    - generic [ref=e190]:
+                      - paragraph [ref=e191]:
+                        - strong [ref=e192]: "Objective:"
+                        - text: Verify name fields reject invalid characters
+                      - list [ref=e193]:
+                        - listitem [ref=e194]: Enter "John123" in First Name field
+                        - listitem [ref=e195]: Tab out of field
+                        - listitem [ref=e196]: "Verify error: \"Name can only contain letters, spaces, hyphens, and apostrophes\""
+                        - listitem [ref=e197]: "Test special characters: \"John@#$\""
+                        - listitem [ref=e198]: "Test numbers: \"John123\""
+                        - listitem [ref=e199]: "Test valid names: \"O'Connor\", \"Mary-Jane\""
+                      - paragraph [ref=e200]:
+                        - strong [ref=e201]: "Expected Result:"
+                        - text: Invalid characters rejected with appropriate error messages, valid names accepted
+                  - generic [ref=e202]:
+                    - 'heading "TC005: Email Format Validation" [level=5] [ref=e203]'
+                    - generic [ref=e204]:
+                      - paragraph [ref=e205]:
+                        - strong [ref=e206]: "Objective:"
+                        - text: Verify email field validates proper format
+                      - list [ref=e207]:
+                        - listitem [ref=e208]: "Enter invalid email: \"notanemail\""
+                        - listitem [ref=e209]: "Verify error: \"Please enter a valid email address\""
+                        - listitem [ref=e210]: "Test various invalid formats: \"user@\", \"@domain.com\", \"user.domain\""
+                        - listitem [ref=e211]: "Test valid email: \"user@example.com\""
+                      - paragraph [ref=e212]:
+                        - strong [ref=e213]: "Expected Result:"
+                        - text: Invalid emails rejected, valid emails accepted with green checkmark
+              - generic [ref=e214]:
+                - generic [ref=e215]:
+                  - text: 🎨
+                  - heading "UI/UX Test Cases" [level=4] [ref=e216]
+                  - generic [ref=e217]: Test user interface and experience aspects
+                - generic [ref=e218]:
+                  - generic [ref=e219]:
+                    - 'heading "TC006: Visual Feedback Testing" [level=5] [ref=e220]'
+                    - generic [ref=e221]:
+                      - paragraph [ref=e222]:
+                        - strong [ref=e223]: "Objective:"
+                        - text: Verify proper visual feedback for user actions
+                      - list [ref=e224]:
+                        - listitem [ref=e225]: Focus on each input field and verify blue border appears
+                        - listitem [ref=e226]: Enter invalid data and verify red border with error message
+                        - listitem [ref=e227]: Enter valid data and verify green border with checkmark
+                        - listitem [ref=e228]: Check that error messages are clear and helpful
+                      - paragraph [ref=e229]:
+                        - strong [ref=e230]: "Expected Result:"
+                        - text: Clear visual indicators for all field states, helpful error messages
+                  - generic [ref=e231]:
+                    - 'heading "TC007: Responsive Design Testing" [level=5] [ref=e232]'
+                    - generic [ref=e233]:
+                      - paragraph [ref=e234]:
+                        - strong [ref=e235]: "Objective:"
+                        - text: Verify form works on different screen sizes
+                      - list [ref=e236]:
+                        - listitem [ref=e237]: Test on desktop resolution (1920x1080)
+                        - listitem [ref=e238]: Test on tablet resolution (768x1024)
+                        - listitem [ref=e239]: Test on mobile resolution (375x667)
+                        - listitem [ref=e240]: Verify form layout adapts properly
+                        - listitem [ref=e241]: Ensure all elements remain accessible
+                      - paragraph [ref=e242]:
+                        - strong [ref=e243]: "Expected Result:"
+                        - text: Form adapts to different screen sizes, maintains usability
+              - generic [ref=e244]:
+                - generic [ref=e245]:
+                  - text: 🤖
+                  - heading "Automation Test Cases" [level=4] [ref=e246]
+                  - generic [ref=e247]: Specific scenarios for automation testing practice
+                - generic [ref=e249]:
+                  - 'heading "TC008: Playwright Automation Examples" [level=5] [ref=e250]'
+                  - generic [ref=e251]:
+                    - paragraph [ref=e252]:
+                      - strong [ref=e253]: "Objective:"
+                      - text: Practice common Playwright automation patterns
+                    - generic [ref=e254]:
+                      - heading "Element Locators to Practice:" [level=6] [ref=e255]
+                      - list [ref=e256]:
+                        - listitem [ref=e257]:
+                          - code [ref=e258]: page.getByTestId('firstName')
+                          - text: "- Test ID locator"
+                        - listitem [ref=e259]:
+                          - code [ref=e260]: page.locator('#gridEmail')
+                          - text: "- ID locator"
+                        - listitem [ref=e261]:
+                          - code [ref=e262]: page.getByLabel('Country *')
+                          - text: "- Label locator"
+                        - listitem [ref=e263]:
+                          - code [ref=e264]: "page.getByRole('button', { name: 'Submit' })"
+                          - text: "- Role locator"
+                      - heading "Actions to Practice:" [level=6] [ref=e265]
+                      - list [ref=e266]:
+                        - listitem [ref=e267]:
+                          - text: "Fill text inputs:"
+                          - code [ref=e268]: await page.fill('[data-testid="firstName"]', 'John')
+                        - listitem [ref=e269]:
+                          - text: "Select dropdowns:"
+                          - code [ref=e270]: await page.selectOption('#country', 'USA')
+                        - listitem [ref=e271]:
+                          - text: "Click buttons:"
+                          - code [ref=e272]: await page.click('button[type="submit"]')
+                        - listitem [ref=e273]:
+                          - text: "Verify text:"
+                          - code [ref=e274]: await expect(page.locator('.success-message')).toContainText('Form submitted')
+                    - paragraph [ref=e275]:
+                      - strong [ref=e276]: "Expected Result:"
+                      - text: Successful automation of all form interactions using various Playwright methods
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+```

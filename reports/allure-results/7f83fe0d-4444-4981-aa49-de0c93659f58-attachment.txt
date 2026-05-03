@@ -1,0 +1,11 @@
+{
+  bookingid: 3172,
+  booking: {
+    firstname: 'Irwin',
+    lastname: 'Kulas',
+    totalprice: 55,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Lunch'
+  }
+}

@@ -1,0 +1,9 @@
+{ token: 'f1fe2d3b055ec55' }
+{
+  firstname: 'Pearl',
+  lastname: 'Mayer',
+  totalprice: 188,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Lunch'
+}

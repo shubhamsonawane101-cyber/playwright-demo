@@ -1,0 +1,12 @@
+{ token: '8e660c4e01d17ea' }
+{
+  bookingid: 1542,
+  booking: {
+    firstname: 'Maude',
+    lastname: 'Erdman',
+    totalprice: 70,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-04-26' },
+    additionalneeds: 'Breakfast'
+  }
+}

@@ -1,0 +1,1 @@
+locator('tbody tr').filter({ has: getByText('PBKS') }).locator('td').nth(9)

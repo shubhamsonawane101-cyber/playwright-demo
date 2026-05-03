@@ -1,0 +1,9 @@
+{ token: 'b7adee8f4fcd25a' }
+{
+  firstname: 'Shubham',
+  lastname: 'Stiedemann',
+  totalprice: 188,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Lunch'
+}

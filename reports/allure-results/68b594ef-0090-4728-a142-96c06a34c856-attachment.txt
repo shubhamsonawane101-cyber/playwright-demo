@@ -1,0 +1,12 @@
+{ token: '4c41789a98dfff5' }
+{
+  bookingid: 3612,
+  booking: {
+    firstname: 'Stuart',
+    lastname: 'Schumm',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Lunch'
+  }
+}

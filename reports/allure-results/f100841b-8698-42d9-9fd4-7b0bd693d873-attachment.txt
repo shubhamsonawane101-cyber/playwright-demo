@@ -1,0 +1,2 @@
+Status before clicking the buttongetByText('Not clicked')
+After clicking buttongetByText('Button clicked successfully!')

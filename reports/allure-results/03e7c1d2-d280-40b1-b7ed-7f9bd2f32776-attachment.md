@@ -1,0 +1,333 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - main [active] [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Professional automation testing environment for hands-on practice
+        - generic [ref=e14]:
+          - generic [ref=e15]: 10 Practice Modules
+          - generic [ref=e16]: Real-world Scenarios
+          - generic [ref=e17]: Industry Standards
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🏦
+          - generic [ref=e21]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e22]'
+            - paragraph [ref=e23]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e24] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e29]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e30]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 📊
+              - generic [ref=e33]: Grid Forms
+            - generic [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 📝
+              - generic [ref=e36]: Form Practice
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 🪟
+              - generic [ref=e39]: Modals
+            - generic [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 🖼️
+              - generic [ref=e42]: Frames
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 📋
+              - generic [ref=e45]: Smart Table
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47]: 📁
+              - generic [ref=e48]: File Ops
+            - generic [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: 🔗
+              - generic [ref=e51]: API Testing
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 🌐
+              - generic [ref=e54]: Network Internals
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: 🎨
+              - generic [ref=e57]: UI Elements
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59]: 👤
+              - generic [ref=e60]: Shadow DOM
+            - generic [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 🔐
+              - generic [ref=e63]: Authentication
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: ⏱️
+              - generic [ref=e66]: Auto Waiting
+            - generic [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: 🧠
+              - generic [ref=e69]: Quiz
+            - generic [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 🎭
+              - generic [ref=e72]: Dynamic UI
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 👥
+              - generic [ref=e75]: Role Access
+            - generic [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 🌍
+              - generic [ref=e78]: Localization
+            - generic [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: ♿
+              - generic [ref=e81]: Accessibility
+            - generic [ref=e82] [cursor=pointer]:
+              - generic [ref=e83]: 📸
+              - generic [ref=e84]: Visual Tests
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: ⚠️
+              - generic [ref=e87]: Error Handling
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - heading "Smart Table" [level=2] [ref=e90]
+            - paragraph [ref=e91]: Practice with interactive data tables including add, edit, delete operations and data manipulation.
+            - generic [ref=e92]:
+              - button "➕ Add New Row" [ref=e93] [cursor=pointer]
+              - button "📊 Generate Sample Data" [ref=e94] [cursor=pointer]
+              - button "🔄 Reset Table" [ref=e95] [cursor=pointer]
+              - button "🗑️ Clear All" [ref=e96] [cursor=pointer]
+            - table [ref=e98]:
+              - rowgroup [ref=e99]:
+                - row "Actions ID First Name Last Name Username E-mail Age" [ref=e100]:
+                  - columnheader "Actions" [ref=e101]
+                  - columnheader "ID" [ref=e102]
+                  - columnheader "First Name" [ref=e103]
+                  - columnheader "Last Name" [ref=e104]
+                  - columnheader "Username" [ref=e105]
+                  - columnheader "E-mail" [ref=e106]
+                  - columnheader "Age" [ref=e107]
+              - rowgroup [ref=e108]:
+                - row "✏️ 🗑️ 1 Mark Otto @mdo mdo@gmail.com 28" [ref=e109]:
+                  - cell "✏️ 🗑️" [ref=e110]:
+                    - generic [ref=e111]:
+                      - button "✏️" [ref=e112] [cursor=pointer]
+                      - button "🗑️" [ref=e113] [cursor=pointer]
+                  - cell "1" [ref=e114]
+                  - cell "Mark" [ref=e115]
+                  - cell "Otto" [ref=e116]
+                  - cell "@mdo" [ref=e117]
+                  - cell "mdo@gmail.com" [ref=e118]
+                  - cell "28" [ref=e119]
+                - row "✏️ 🗑️ 2 Jacob Thornton @fat fat@yandex.ru 45" [ref=e120]:
+                  - cell "✏️ 🗑️" [ref=e121]:
+                    - generic [ref=e122]:
+                      - button "✏️" [ref=e123] [cursor=pointer]
+                      - button "🗑️" [ref=e124] [cursor=pointer]
+                  - cell "2" [ref=e125]
+                  - cell "Jacob" [ref=e126]
+                  - cell "Thornton" [ref=e127]
+                  - cell "@fat" [ref=e128]
+                  - cell "fat@yandex.ru" [ref=e129]
+                  - cell "45" [ref=e130]
+                - row "✏️ 🗑️ 3 Larry Bird @twitter twitter@outlook.com 18" [ref=e131]:
+                  - cell "✏️ 🗑️" [ref=e132]:
+                    - generic [ref=e133]:
+                      - button "✏️" [ref=e134] [cursor=pointer]
+                      - button "🗑️" [ref=e135] [cursor=pointer]
+                  - cell "3" [ref=e136]
+                  - cell "Larry" [ref=e137]
+                  - cell "Bird" [ref=e138]
+                  - cell "@twitter" [ref=e139]
+                  - cell "twitter@outlook.com" [ref=e140]
+                  - cell "18" [ref=e141]
+                - row "✏️ 🗑️ 4 John Snow @snow snow@gmail.com 20" [ref=e142]:
+                  - cell "✏️ 🗑️" [ref=e143]:
+                    - generic [ref=e144]:
+                      - button "✏️" [ref=e145] [cursor=pointer]
+                      - button "🗑️" [ref=e146] [cursor=pointer]
+                  - cell "4" [ref=e147]
+                  - cell "John" [ref=e148]
+                  - cell "Snow" [ref=e149]
+                  - cell "@snow" [ref=e150]
+                  - cell "snow@gmail.com" [ref=e151]
+                  - cell "20" [ref=e152]
+                - row "✏️ 🗑️ 5 Jack Sparrow @jack jack@yandex.ru 30" [ref=e153]:
+                  - cell "✏️ 🗑️" [ref=e154]:
+                    - generic [ref=e155]:
+                      - button "✏️" [ref=e156] [cursor=pointer]
+                      - button "🗑️" [ref=e157] [cursor=pointer]
+                  - cell "5" [ref=e158]
+                  - cell "Jack" [ref=e159]
+                  - cell "Sparrow" [ref=e160]
+                  - cell "@jack" [ref=e161]
+                  - cell "jack@yandex.ru" [ref=e162]
+                  - cell "30" [ref=e163]
+                - row "✏️ 🗑️ 6 Ann Smith @ann ann@gmail.com 21" [ref=e164]:
+                  - cell "✏️ 🗑️" [ref=e165]:
+                    - generic [ref=e166]:
+                      - button "✏️" [ref=e167] [cursor=pointer]
+                      - button "🗑️" [ref=e168] [cursor=pointer]
+                  - cell "6" [ref=e169]
+                  - cell "Ann" [ref=e170]
+                  - cell "Smith" [ref=e171]
+                  - cell "@ann" [ref=e172]
+                  - cell "ann@gmail.com" [ref=e173]
+                  - cell "21" [ref=e174]
+                - row "✏️ 🗑️ 7 Barbara Black @barbara barbara@yandex.ru 43" [ref=e175]:
+                  - cell "✏️ 🗑️" [ref=e176]:
+                    - generic [ref=e177]:
+                      - button "✏️" [ref=e178] [cursor=pointer]
+                      - button "🗑️" [ref=e179] [cursor=pointer]
+                  - cell "7" [ref=e180]
+                  - cell "Barbara" [ref=e181]
+                  - cell "Black" [ref=e182]
+                  - cell "@barbara" [ref=e183]
+                  - cell "barbara@yandex.ru" [ref=e184]
+                  - cell "43" [ref=e185]
+                - row "✏️ 🗑️ 8 Sevan Bagrat @sevan sevan@outlook.com 13" [ref=e186]:
+                  - cell "✏️ 🗑️" [ref=e187]:
+                    - generic [ref=e188]:
+                      - button "✏️" [ref=e189] [cursor=pointer]
+                      - button "🗑️" [ref=e190] [cursor=pointer]
+                  - cell "8" [ref=e191]
+                  - cell "Sevan" [ref=e192]
+                  - cell "Bagrat" [ref=e193]
+                  - cell "@sevan" [ref=e194]
+                  - cell "sevan@outlook.com" [ref=e195]
+                  - cell "13" [ref=e196]
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - strong [ref=e199]: "Total Rows:"
+                - text: "8"
+              - generic [ref=e200]:
+                - strong [ref=e201]: "Average Age:"
+                - text: "27.3"
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - heading "🧪 Smart Table - Testing Instructions" [level=3] [ref=e204]
+              - paragraph [ref=e205]: Test data table operations, CRUD functionality, and data validation
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - generic [ref=e208]:
+                  - text: 📊
+                  - heading "Data Display Testing" [level=4] [ref=e209]
+                  - generic [ref=e210]: Test table rendering, sorting, and data visibility
+                - generic [ref=e212]:
+                  - 'heading "TC023: Table Display and Sorting" [level=5] [ref=e213]'
+                  - generic [ref=e214]:
+                    - paragraph [ref=e215]:
+                      - strong [ref=e216]: "Objective:"
+                      - text: Verify table displays data correctly and sorting works
+                    - list [ref=e217]:
+                      - listitem [ref=e218]: Verify table displays all columns (Name, Email, Age, Department)
+                      - listitem [ref=e219]: Check table loads with initial data (3+ rows)
+                      - listitem [ref=e220]: Click Name column header - verify alphabetical sorting
+                      - listitem [ref=e221]: Click Age column header - verify numerical sorting
+                      - listitem [ref=e222]: Verify sort direction indicators (↑/↓) appear
+                      - listitem [ref=e223]: Test reverse sorting by clicking same column again
+                    - paragraph [ref=e224]:
+                      - strong [ref=e225]: "Expected Result:"
+                      - text: Table displays correctly with functional sorting on all columns
+              - generic [ref=e226]:
+                - generic [ref=e227]:
+                  - text: ✏️
+                  - heading "CRUD Operations Testing" [level=4] [ref=e228]
+                  - generic [ref=e229]: Test Create, Read, Update, Delete functionality
+                - generic [ref=e231]:
+                  - 'heading "TC024: Add/Edit/Delete Records" [level=5] [ref=e232]'
+                  - generic [ref=e233]:
+                    - paragraph [ref=e234]:
+                      - strong [ref=e235]: "Objective:"
+                      - text: Verify all CRUD operations work correctly
+                    - list [ref=e236]:
+                      - listitem [ref=e237]: Click "Add New" button - verify form appears
+                      - listitem [ref=e238]: "Fill form: Name=\"Test User\", Email=\"test@test.com\", Age=30, Department=\"QA\""
+                      - listitem [ref=e239]: Click "Save" - verify new row appears in table
+                      - listitem [ref=e240]: Click "Edit" button on any row - verify form pre-fills with data
+                      - listitem [ref=e241]: Modify data and save - verify changes reflected in table
+                      - listitem [ref=e242]: Click "Delete" button - verify confirmation dialog appears
+                      - listitem [ref=e243]: Confirm deletion - verify row removed from table
+                    - paragraph [ref=e244]:
+                      - strong [ref=e245]: "Expected Result:"
+                      - text: All CRUD operations work with proper data persistence
+              - generic [ref=e246]:
+                - generic [ref=e247]:
+                  - text: 🔍
+                  - heading "Data Validation Testing" [level=4] [ref=e248]
+                  - generic [ref=e249]: Test form validation and data integrity
+                - generic [ref=e251]:
+                  - 'heading "TC025: Form Validation and Error Handling" [level=5] [ref=e252]'
+                  - generic [ref=e253]:
+                    - paragraph [ref=e254]:
+                      - strong [ref=e255]: "Objective:"
+                      - text: Verify form validation prevents invalid data entry
+                    - list [ref=e256]:
+                      - listitem [ref=e257]: Try to save empty form - verify error messages appear
+                      - listitem [ref=e258]: Enter invalid email format - verify email validation error
+                      - listitem [ref=e259]: Enter negative age - verify age validation error
+                      - listitem [ref=e260]: Enter age > 100 - verify maximum age validation
+                      - listitem [ref=e261]: Try duplicate email entry - verify uniqueness validation
+                      - listitem [ref=e262]: Test special characters in name field
+                    - paragraph [ref=e263]:
+                      - strong [ref=e264]: "Expected Result:"
+                      - text: Proper validation prevents invalid data with clear error messages
+              - generic [ref=e265]:
+                - generic [ref=e266]:
+                  - text: 📈
+                  - heading "Statistics and Performance Testing" [level=4] [ref=e267]
+                  - generic [ref=e268]: Test calculated values and performance metrics
+                - generic [ref=e270]:
+                  - 'heading "TC026: Statistics Calculation" [level=5] [ref=e271]'
+                  - generic [ref=e272]:
+                    - paragraph [ref=e273]:
+                      - strong [ref=e274]: "Objective:"
+                      - text: Verify statistics update correctly with data changes
+                    - list [ref=e275]:
+                      - listitem [ref=e276]: Check initial "Total Rows" count matches visible rows
+                      - listitem [ref=e277]: Check "Average Age" calculation is mathematically correct
+                      - listitem [ref=e278]: Add new record - verify Total Rows increments
+                      - listitem [ref=e279]: Add record with different age - verify Average Age recalculates
+                      - listitem [ref=e280]: Delete record - verify both statistics update
+                      - listitem [ref=e281]: Test with edge cases (age 0, age 100)
+                    - paragraph [ref=e282]:
+                      - strong [ref=e283]: "Expected Result:"
+                      - text: Statistics accurately reflect current table data in real-time
+              - generic [ref=e284]:
+                - generic [ref=e285]:
+                  - text: 🤖
+                  - heading "Automation Testing Scenarios" [level=4] [ref=e286]
+                  - generic [ref=e287]: Playwright-specific test cases for table operations
+                - generic [ref=e289]:
+                  - 'heading "TC027: Table Automation Testing" [level=5] [ref=e290]'
+                  - generic [ref=e291]:
+                    - paragraph [ref=e292]:
+                      - strong [ref=e293]: "Objective:"
+                      - text: Practice automation of table interactions
+                    - generic [ref=e294]:
+                      - heading "Key Automation Patterns:" [level=6] [ref=e295]
+                      - list [ref=e296]:
+                        - listitem [ref=e297]:
+                          - text: "Count table rows:"
+                          - code [ref=e298]: await page.locator('table tbody tr').count()
+                        - listitem [ref=e299]:
+                          - text: "Find specific row:"
+                          - code [ref=e300]: await page.locator('tr:has-text("john@example.com")')
+                        - listitem [ref=e301]:
+                          - text: "Click edit button:"
+                          - code [ref=e302]: await page.locator('tr:has-text("John") .edit-btn').click()
+                        - listitem [ref=e303]:
+                          - text: "Verify sort order:"
+                          - code [ref=e304]: await page.locator('table tbody tr:first-child td:first-child').textContent()
+                        - listitem [ref=e305]:
+                          - text: "Fill and submit form:"
+                          - code [ref=e306]: await page.fill('#name', 'Test'); await page.click('#save')
+                    - paragraph [ref=e307]:
+                      - strong [ref=e308]: "Expected Result:"
+                      - text: Successful automation of all table CRUD operations
+```

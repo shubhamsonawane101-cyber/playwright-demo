@@ -1,0 +1,3 @@
+No. of columns 7
+getByTestId('smartTable').locator('tbody tr')
+No. of rows 8

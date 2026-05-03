@@ -1,0 +1,13 @@
+{ token: '5673fd91a0260d8' }
+{
+  bookingid: 2477,
+  booking: {
+    firstname: 'Jim',
+    lastname: 'Brown',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}
+2477

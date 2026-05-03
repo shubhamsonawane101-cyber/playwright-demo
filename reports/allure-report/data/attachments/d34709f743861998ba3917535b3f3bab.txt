@@ -1,0 +1,12 @@
+{ token: '2060b6357f024c4' }
+{
+  bookingid: 3292,
+  booking: {
+    firstname: 'Shubham',
+    lastname: 'Sonawane',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Breakfast'
+  }
+}

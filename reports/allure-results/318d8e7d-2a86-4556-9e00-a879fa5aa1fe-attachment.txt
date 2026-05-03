@@ -1,0 +1,2 @@
+Status before clicking the button[object Promise]
+After clicking button[object Promise]

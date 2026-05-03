@@ -1,0 +1,442 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic:
+    - banner [ref=e2]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "BCCI Logo BCCI.TV" [ref=e7] [cursor=pointer]:
+            - /url: https://www.bcci.tv/
+            - img "BCCI Logo" [ref=e8]
+            - text: BCCI.TV
+          - text: "|"
+          - link "WPL Logo" [ref=e9] [cursor=pointer]:
+            - /url: https://www.wplt20.com/
+            - img "WPL Logo" [ref=e10]
+        - generic [ref=e11]:
+          - generic [ref=e12]: Follow Us
+          - link "twitter" [ref=e13] [cursor=pointer]:
+            - /url: https://twitter.com/IPL
+          - link "instagram" [ref=e14] [cursor=pointer]:
+            - /url: https://www.instagram.com/iplt20/
+          - link "facebook" [ref=e15] [cursor=pointer]:
+            - /url: https://www.facebook.com/IPL/
+      - generic [ref=e17]:
+        - link "ipl-logo-new-old" [ref=e19] [cursor=pointer]:
+          - /url: https://www.iplt20.com
+          - img "ipl-logo-new-old" [ref=e20]
+        - navigation [ref=e24]:
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - link "TICKETS" [ref=e27] [cursor=pointer]:
+                - /url: https://www.iplt20.com/matches/tickets
+            - listitem [ref=e28]:
+              - link "MATCHES" [ref=e29] [cursor=pointer]:
+                - /url: https://www.iplt20.com/matches/fixtures
+            - listitem [ref=e30]:
+              - link "POINTS TABLE" [ref=e31] [cursor=pointer]:
+                - /url: https://www.iplt20.com/matches/points-table
+            - listitem [ref=e32]:
+              - link "VIDEOS" [ref=e33] [cursor=pointer]:
+                - /url: https://www.iplt20.com/videos
+            - listitem [ref=e34]:
+              - link "NEWS" [ref=e35] [cursor=pointer]:
+                - /url: https://www.iplt20.com/news
+            - listitem [ref=e36]:
+              - link "TEAMS" [ref=e37] [cursor=pointer]:
+                - /url: https://www.iplt20.com/teams
+            - listitem [ref=e38]:
+              - link "FANTASY" [ref=e39] [cursor=pointer]:
+                - /url: https://fantasy.iplt20.com/
+            - listitem [ref=e40]:
+              - link "MORE" [ref=e41] [cursor=pointer]:
+                - /url: javascript:void(0)
+        - generic [ref=e43]:
+          - link "fan-poll" [ref=e44] [cursor=pointer]:
+            - /url: https://www.iplt20.com/fan-poll
+            - img "fan-poll" [ref=e45]
+          - link "viewers-choice" [ref=e46] [cursor=pointer]:
+            - /url: https://www.iplt20.com/polls/emerging-player
+            - img "viewers-choice" [ref=e47]
+          - button "new-search-icon" [ref=e48] [cursor=pointer]:
+            - img "new-search-icon" [ref=e49]
+        - text: 
+    - generic [ref=e50]:
+      - generic [ref=e52]:
+        - link "Home" [ref=e53] [cursor=pointer]:
+          - /url: https://www.iplt20.com/
+        - text: /
+        - link "Matches" [ref=e54] [cursor=pointer]:
+          - /url: https://www.iplt20.com/matches
+        - text: /
+        - link "Points Table" [ref=e55] [cursor=pointer]:
+          - /url: ""
+      - generic [ref=e60]: MATCHES
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - link "FIXTURES" [ref=e63] [cursor=pointer]:
+            - /url: https://www.iplt20.com/matches/fixtures
+        - listitem [ref=e64]:
+          - link "RESULTS" [ref=e65] [cursor=pointer]:
+            - /url: https://www.iplt20.com/matches/results
+        - listitem [ref=e66]:
+          - link "POINTS TABLE" [ref=e67] [cursor=pointer]:
+            - /url: https://www.iplt20.com/matches/points-table
+        - listitem [ref=e68]:
+          - link "PLAYOFFS" [ref=e69] [cursor=pointer]:
+            - /url: https://www.iplt20.com/matches/playoffs
+      - table [ref=e83]:
+        - rowgroup [ref=e84]:
+          - row "POS TEAM P W L NR NRR FOR AGAINST PTS RECENT FORM" [ref=e85]:
+            - columnheader "POS" [ref=e86]
+            - columnheader [ref=e87]
+            - columnheader "TEAM" [ref=e88]
+            - columnheader "P" [ref=e89]
+            - columnheader "W" [ref=e90]
+            - columnheader "L" [ref=e91]
+            - columnheader "NR" [ref=e92]
+            - columnheader "NRR" [ref=e93]
+            - columnheader "FOR" [ref=e94]
+            - columnheader "AGAINST" [ref=e95]
+            - columnheader "PTS" [ref=e96]
+            - columnheader "RECENT FORM" [ref=e97]
+        - rowgroup [ref=e98]:
+          - row "1 PBKS 8 6 1 1 1.043 1537/132.0 1477/139.2 13 L W W W W" [ref=e99]:
+            - cell "1" [ref=e100]
+            - cell [ref=e101]
+            - cell "PBKS" [ref=e103]:
+              - heading "PBKS" [level=2] [ref=e106]
+            - cell "8" [ref=e107]
+            - cell "6" [ref=e108]
+            - cell "1" [ref=e109]
+            - cell "1" [ref=e110]
+            - cell "1.043" [ref=e111]
+            - cell "1537/132.0" [ref=e112]
+            - cell "1477/139.2" [ref=e113]
+            - cell "13" [ref=e114]
+            - cell "L W W W W" [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e117]: L
+                - generic [ref=e118]: W
+                - generic [ref=e119]: W
+                - generic [ref=e120]: W
+                - generic [ref=e121]: W
+          - row "2 RCB 9 6 3 0 1.420 1656/156.1 1595/173.4 12 L W W L W" [ref=e122]:
+            - cell "2" [ref=e123]
+            - cell [ref=e124]
+            - cell "RCB" [ref=e126]:
+              - heading "RCB" [level=2] [ref=e129]
+            - cell "9" [ref=e130]
+            - cell "6" [ref=e131]
+            - cell "3" [ref=e132]
+            - cell "0" [ref=e133]
+            - cell "1.420" [ref=e134]
+            - cell "1656/156.1" [ref=e135]
+            - cell "1595/173.4" [ref=e136]
+            - cell "12" [ref=e137]
+            - cell "L W W L W" [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: L
+                - generic [ref=e141]: W
+                - generic [ref=e142]: W
+                - generic [ref=e143]: L
+                - generic [ref=e144]: W
+          - row "3 SRH 9 6 3 0 0.832 1932/177.1 1756/174.2 12 W W W W W" [ref=e145]:
+            - cell "3" [ref=e146]
+            - cell [ref=e147]
+            - cell "SRH" [ref=e149]:
+              - heading "SRH" [level=2] [ref=e152]
+            - cell "9" [ref=e153]
+            - cell "6" [ref=e154]
+            - cell "3" [ref=e155]
+            - cell "0" [ref=e156]
+            - cell "0.832" [ref=e157]
+            - cell "1932/177.1" [ref=e158]
+            - cell "1756/174.2" [ref=e159]
+            - cell "12" [ref=e160]
+            - cell "W W W W W" [ref=e161]:
+              - generic [ref=e162]:
+                - generic [ref=e163]: W
+                - generic [ref=e164]: W
+                - generic [ref=e165]: W
+                - generic [ref=e166]: W
+                - generic [ref=e167]: W
+          - row "4 RR 10 6 4 0 0.510 1844/180.3 1828/188.2 12 L W L W L" [ref=e168]:
+            - cell "4" [ref=e169]
+            - cell [ref=e170]
+            - cell "RR" [ref=e172]:
+              - heading "RR" [level=2] [ref=e175]
+            - cell "10" [ref=e176]
+            - cell "6" [ref=e177]
+            - cell "4" [ref=e178]
+            - cell "0" [ref=e179]
+            - cell "0.510" [ref=e180]
+            - cell "1844/180.3" [ref=e181]
+            - cell "1828/188.2" [ref=e182]
+            - cell "12" [ref=e183]
+            - cell "L W L W L" [ref=e184]:
+              - generic [ref=e185]:
+                - generic [ref=e186]: L
+                - generic [ref=e187]: W
+                - generic [ref=e188]: L
+                - generic [ref=e189]: W
+                - generic [ref=e190]: L
+          - row "5 GT 9 5 4 0 -0.192 1547/170.5 1646/178.0 10 W W L L W" [ref=e191]:
+            - cell "5" [ref=e192]
+            - cell [ref=e193]
+            - cell "GT" [ref=e195]:
+              - heading "GT" [level=2] [ref=e198]
+            - cell "9" [ref=e199]
+            - cell "5" [ref=e200]
+            - cell "4" [ref=e201]
+            - cell "0" [ref=e202]
+            - cell "-0.192" [ref=e203]
+            - cell "1547/170.5" [ref=e204]
+            - cell "1646/178.0" [ref=e205]
+            - cell "10" [ref=e206]
+            - cell "W W L L W" [ref=e207]:
+              - generic [ref=e208]:
+                - generic [ref=e209]: W
+                - generic [ref=e210]: W
+                - generic [ref=e211]: L
+                - generic [ref=e212]: L
+                - generic [ref=e213]: W
+          - row "6 DC 9 4 5 0 -0.895 1646/174.2 1709/165.2 8 W L L L W" [ref=e214]:
+            - cell "6" [ref=e215]
+            - cell [ref=e216]
+            - cell "DC" [ref=e218]:
+              - heading "DC" [level=2] [ref=e221]
+            - cell "9" [ref=e222]
+            - cell "4" [ref=e223]
+            - cell "5" [ref=e224]
+            - cell "0" [ref=e225]
+            - cell "-0.895" [ref=e226]
+            - cell "1646/174.2" [ref=e227]
+            - cell "1709/165.2" [ref=e228]
+            - cell "8" [ref=e229]
+            - cell "W L L L W" [ref=e230]:
+              - generic [ref=e231]:
+                - generic [ref=e232]: W
+                - generic [ref=e233]: L
+                - generic [ref=e234]: L
+                - generic [ref=e235]: L
+                - generic [ref=e236]: W
+          - row "7 CSK 8 3 5 0 -0.121 1496/160.0 1397/147.3 6 L W L W W" [ref=e237]:
+            - cell "7" [ref=e238]
+            - cell [ref=e239]
+            - cell "CSK" [ref=e241]:
+              - heading "CSK" [level=2] [ref=e244]
+            - cell "8" [ref=e245]
+            - cell "3" [ref=e246]
+            - cell "5" [ref=e247]
+            - cell "0" [ref=e248]
+            - cell "-0.121" [ref=e249]
+            - cell "1496/160.0" [ref=e250]
+            - cell "1397/147.3" [ref=e251]
+            - cell "6" [ref=e252]
+            - cell "L W L W W" [ref=e253]:
+              - generic [ref=e254]:
+                - generic [ref=e255]: L
+                - generic [ref=e256]: W
+                - generic [ref=e257]: L
+                - generic [ref=e258]: W
+                - generic [ref=e259]: W
+          - row "8 KKR 8 2 5 1 -0.751 1218/139.4 1315/138.5 5 W W L L L" [ref=e260]:
+            - cell "8" [ref=e261]
+            - cell [ref=e262]
+            - cell "KKR" [ref=e264]:
+              - heading "KKR" [level=2] [ref=e267]
+            - cell "8" [ref=e268]
+            - cell "2" [ref=e269]
+            - cell "5" [ref=e270]
+            - cell "1" [ref=e271]
+            - cell "-0.751" [ref=e272]
+            - cell "1218/139.4" [ref=e273]
+            - cell "1315/138.5" [ref=e274]
+            - cell "5" [ref=e275]
+            - cell "W W L L L" [ref=e276]:
+              - generic [ref=e277]:
+                - generic [ref=e278]: W
+                - generic [ref=e279]: W
+                - generic [ref=e280]: L
+                - generic [ref=e281]: L
+                - generic [ref=e282]: L
+          - row "9 MI 8 2 6 0 -0.784 1472/150.1 1528/144.2 4 L L W L L" [ref=e283]:
+            - cell "9" [ref=e284]
+            - cell [ref=e285]
+            - cell "MI" [ref=e287]:
+              - heading "MI" [level=2] [ref=e290]
+            - cell "8" [ref=e291]
+            - cell "2" [ref=e292]
+            - cell "6" [ref=e293]
+            - cell "0" [ref=e294]
+            - cell "-0.784" [ref=e295]
+            - cell "1472/150.1" [ref=e296]
+            - cell "1528/144.2" [ref=e297]
+            - cell "4" [ref=e298]
+            - cell "L L W L L" [ref=e299]:
+              - generic [ref=e300]:
+                - generic [ref=e301]: L
+                - generic [ref=e302]: L
+                - generic [ref=e303]: W
+                - generic [ref=e304]: L
+                - generic [ref=e305]: L
+          - row "10 LSG 8 2 6 0 -1.106 1267/159.5 1364/151.0 4 L L L L L" [ref=e306]:
+            - cell "10" [ref=e307]
+            - cell [ref=e308]
+            - cell "LSG" [ref=e310]:
+              - heading "LSG" [level=2] [ref=e313]
+            - cell "8" [ref=e314]
+            - cell "2" [ref=e315]
+            - cell "6" [ref=e316]
+            - cell "0" [ref=e317]
+            - cell "-1.106" [ref=e318]
+            - cell "1267/159.5" [ref=e319]
+            - cell "1364/151.0" [ref=e320]
+            - cell "4" [ref=e321]
+            - cell "L L L L L" [ref=e322]:
+              - generic [ref=e323]:
+                - generic [ref=e324]: L
+                - generic [ref=e325]: L
+                - generic [ref=e326]: L
+                - generic [ref=e327]: L
+                - generic [ref=e328]: L
+  - contentinfo [ref=e329]:
+    - generic [ref=e332]:
+      - generic [ref=e334]:
+        - generic [ref=e335]: title sponsor
+        - link "new-sponsor-tata-logo" [ref=e336] [cursor=pointer]:
+          - /url: https://www.tata.com/
+          - img "new-sponsor-tata-logo" [ref=e337]
+      - generic [ref=e338]:
+        - generic [ref=e339]: PREMIER PARTNERS
+        - generic [ref=e340]:
+          - link "new-sponsor-angelone-logo" [ref=e341] [cursor=pointer]:
+            - /url: https://www.angelone.in/
+            - img "new-sponsor-angelone-logo" [ref=e342]
+          - link "new-sponsor-rupay-logo" [ref=e343] [cursor=pointer]:
+            - /url: https://www.rupay.co.in/
+            - img "new-sponsor-rupay-logo" [ref=e344]
+          - link "google-ai-logo" [ref=e345] [cursor=pointer]:
+            - /url: https://www.google.com/search?udm=50&aep=11&authuser=1
+            - img "google-ai-logo" [ref=e346]
+      - generic [ref=e347]:
+        - generic [ref=e348]:
+          - generic [ref=e349]:
+            - text: UMPIRE
+            - text: PARTNER
+          - link "new-partner-wonder-cement" [ref=e350] [cursor=pointer]:
+            - /url: https://www.wondercement.com/
+            - img "new-partner-wonder-cement" [ref=e351]
+        - generic [ref=e352]:
+          - generic [ref=e353]:
+            - text: strategic
+            - text: timeout partner
+          - link "new-sponsor-ceat-logo" [ref=e354] [cursor=pointer]:
+            - /url: https://www.ceat.com/
+            - img "new-sponsor-ceat-logo" [ref=e355]
+        - generic:
+          - generic:
+            - text: GOOD TIMES
+            - text: partner
+          - link "new-sponsor-kingfisher-logo":
+            - /url: https://www.kingfisher.com/
+            - img "new-sponsor-kingfisher-logo"
+        - generic:
+          - generic:
+            - text: official
+            - text: broadcaster
+          - link "new-sponsor-start-sports-logo":
+            - /url: https://www.hotstar.com
+            - img "new-sponsor-start-sports-logo"
+        - generic [ref=e356]:
+          - generic [ref=e357]:
+            - text: official digital
+            - text: streaming partner
+          - link "new-sponsor-jio-hotstar-logo" [ref=e358] [cursor=pointer]:
+            - /url: https://www.hotstar.com/in/sports/cricket/tournaments/indian-premier-league
+            - img "new-sponsor-jio-hotstar-logo" [ref=e359]
+    - generic [ref=e360]:
+      - generic [ref=e361]:
+        - generic [ref=e362]:
+          - heading "TEAM" [level=2] [ref=e363]
+          - generic [ref=e364]:
+            - link "Chennai super kings" [ref=e365] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/chennai-super-kings
+            - link "Delhi Capitals" [ref=e366] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/delhi-capitals
+            - link "Gujarat Titans" [ref=e367] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/gujarat-titans
+            - link "Kolkata Knight Riders" [ref=e368] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/kolkata-knight-riders
+            - link "Lucknow Super Giants" [ref=e369] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/lucknow-super-giants
+            - link "Mumbai Indians" [ref=e370] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/mumbai-indians
+            - link "Punjab Kings" [ref=e371] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/punjab-kings
+            - link "Rajasthan Royals" [ref=e372] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/rajasthan-royals
+            - link "Royal Challengers Bengaluru" [ref=e373] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/royal-challengers-bengaluru
+            - link "Sunrisers Hyderabad" [ref=e374] [cursor=pointer]:
+              - /url: https://www.iplt20.com/teams/sunrisers-hyderabad
+        - generic [ref=e375]:
+          - heading "ABOUT" [level=2] [ref=e376]
+          - generic [ref=e377]:
+            - link "About Us" [ref=e378] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/about-us
+            - link "Anti Corruption Code" [ref=e379] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/anti-corruption-code?id=260
+            - link "Anti Doping Rules" [ref=e380] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/anti-doping-rules?id=261
+            - link "TUE Application Form" [ref=e381] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/tue-application-form?id=265
+            - link "Anti Discrimination Code" [ref=e382] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/anti-discrimination-code?id=266
+            - link "Clothing and Equipment Regulations" [ref=e383] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/clothing-and-equipment-regulations?id=267
+            - link "Code Of Conduct For Players and Teams Officials" [ref=e384] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/code-of-conduct-for-players-and-team-officials?id=268
+            - link "News Access Regulations" [ref=e385] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/news-access-regulations?id=270
+            - link "Image Use Terms" [ref=e386] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/image-use-terms?id=271
+        - generic [ref=e387]:
+          - heading "GUIDELINES" [level=2] [ref=e388]
+          - generic [ref=e389]:
+            - link "IPL Code Of Conduct For Match Officials" [ref=e390] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/code-of-conduct-for-match-officials-and-match-official-support-personnel?id=269
+            - link "Brand And Protection Guidelines" [ref=e391] [cursor=pointer]:
+              - /url: https://documents.iplt20.com/bcci/documents/1680174721009_Brand&ContentProtectionGuidelines.pdf
+            - link "Governing Council" [ref=e392] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/governing-council?id=275
+            - link "Match Playing Conditions" [ref=e393] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/match-playing-conditions?id=272
+            - link "PMOA Minimum Standard" [ref=e394] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/pmoa-minimum-standard?id=273
+            - link "Suspect Action Policy" [ref=e395] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/suspect-action-policy?id=290
+        - generic [ref=e396]:
+          - heading "CONTACT" [level=2] [ref=e397]
+          - generic [ref=e398]:
+            - link "Contact Us" [ref=e399] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/contact-us
+            - link "Sponsorship" [ref=e400] [cursor=pointer]:
+              - /url: https://www.iplt20.com/about/contact-us
+            - link "Privacy Policy" [ref=e401] [cursor=pointer]:
+              - /url: https://www.iplt20.com/privacy-policy
+            - link "Terms & Conditions" [ref=e402] [cursor=pointer]:
+              - /url: https://www.iplt20.com/terms-and-conditions
+      - paragraph [ref=e404]: Copyright © IPL 2026 All Rights Reserved.
+  - generic [ref=e406]:
+    - link "What are cookies?" [ref=e407] [cursor=pointer]:
+      - /url: http://www.allaboutcookies.org/
+    - paragraph [ref=e408]:
+      - text: We and selected third parties use cookies or similar technologies for technical purposes and, with your consent, for other purposes as specified in the
+      - link "cookie policy." [ref=e409] [cursor=pointer]:
+        - /url: https://www.iplt20.com/cookie-policy
+    - button "Accept cookies" [active] [ref=e410] [cursor=pointer]
+  - text:                    •               
+```

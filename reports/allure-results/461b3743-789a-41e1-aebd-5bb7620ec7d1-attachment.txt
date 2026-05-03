@@ -1,0 +1,1 @@
+ This is a tooltip that appears on hover or click. Perfect for automation testing! 

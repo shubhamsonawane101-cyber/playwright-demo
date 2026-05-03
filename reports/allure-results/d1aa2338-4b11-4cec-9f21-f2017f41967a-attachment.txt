@@ -1,0 +1,12 @@
+{ token: 'fb9db56743b461d' }
+{
+  bookingid: 2886,
+  booking: {
+    firstname: 'Florine',
+    lastname: 'Hane-Dach',
+    totalprice: 139,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Dinner'
+  }
+}

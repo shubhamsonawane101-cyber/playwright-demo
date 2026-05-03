@@ -1,0 +1,248 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - main [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Professional automation testing environment for hands-on practice
+        - generic [ref=e14]:
+          - generic [ref=e15]: 10 Practice Modules
+          - generic [ref=e16]: Real-world Scenarios
+          - generic [ref=e17]: Industry Standards
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🏦
+          - generic [ref=e21]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e22]'
+            - paragraph [ref=e23]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e24] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e29]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e30]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 📊
+              - generic [ref=e33]: Grid Forms
+            - generic [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 📝
+              - generic [ref=e36]: Form Practice
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 🪟
+              - generic [ref=e39]: Modals
+            - generic [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 🖼️
+              - generic [ref=e42]: Frames
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 📋
+              - generic [ref=e45]: Smart Table
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47]: 📁
+              - generic [ref=e48]: File Ops
+            - generic [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: 🔗
+              - generic [ref=e51]: API Testing
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 🌐
+              - generic [ref=e54]: Network Internals
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: 🎨
+              - generic [ref=e57]: UI Elements
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59]: 👤
+              - generic [ref=e60]: Shadow DOM
+            - generic [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 🔐
+              - generic [ref=e63]: Authentication
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: ⏱️
+              - generic [ref=e66]: Auto Waiting
+            - generic [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: 🧠
+              - generic [ref=e69]: Quiz
+            - generic [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 🎭
+              - generic [ref=e72]: Dynamic UI
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 👥
+              - generic [ref=e75]: Role Access
+            - generic [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 🌍
+              - generic [ref=e78]: Localization
+            - generic [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: ♿
+              - generic [ref=e81]: Accessibility
+            - generic [ref=e82] [cursor=pointer]:
+              - generic [ref=e83]: 📸
+              - generic [ref=e84]: Visual Tests
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: ⚠️
+              - generic [ref=e87]: Error Handling
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+        - generic [ref=e89]:
+          - generic [ref=e90]: ✅
+          - generic [ref=e91]: File "sampletxt.txt" selected!
+          - button "×" [ref=e92] [cursor=pointer]
+        - generic [ref=e93]:
+          - heading "File Operations Practice" [level=2] [ref=e94]
+          - paragraph [ref=e95]: Simple file upload and download operations for automation testing.
+          - generic [ref=e96]:
+            - heading "📤 File Upload" [level=3] [ref=e97]
+            - generic [ref=e98]:
+              - heading "Single File Upload" [level=4] [ref=e99]
+              - generic [ref=e101] [cursor=pointer]:
+                - generic [ref=e102]: 📁
+                - paragraph [ref=e103]: Drag & drop file here or click to browse
+                - button "Choose File" [active] [ref=e104]
+              - generic [ref=e106]:
+                - generic [ref=e107]: sampletxt.txt
+                - generic [ref=e108]: 30 Bytes
+                - button "Remove" [ref=e109] [cursor=pointer]
+            - generic [ref=e110]:
+              - heading "Multiple File Upload" [level=4] [ref=e111]
+              - generic [ref=e113] [cursor=pointer]:
+                - generic [ref=e114]: 📁
+                - paragraph [ref=e115]: Select multiple files for upload
+                - button "Choose Files" [ref=e116]
+          - generic [ref=e117]:
+            - heading "📥 File Download" [level=3] [ref=e118]
+            - generic [ref=e119]:
+              - heading "Sample Downloads" [level=4] [ref=e120]
+              - paragraph [ref=e121]: Practice downloading different file types
+              - generic [ref=e122]:
+                - button "📄 Download PDF" [ref=e123] [cursor=pointer]
+                - button "📊 Download CSV" [ref=e124] [cursor=pointer]
+                - button "📝 Download TXT" [ref=e125] [cursor=pointer]
+                - button "📋 Download JSON" [ref=e126] [cursor=pointer]
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - heading "🧪 File Operations - Testing Instructions" [level=3] [ref=e129]
+              - paragraph [ref=e130]: Test file upload, download, and file handling operations
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - text: 📤
+                  - heading "File Upload Testing" [level=4] [ref=e134]
+                  - generic [ref=e135]: Test single and multiple file upload scenarios
+                - generic [ref=e136]:
+                  - generic [ref=e137]:
+                    - 'heading "TC028: Single File Upload Validation" [level=5] [ref=e138]'
+                    - generic [ref=e139]:
+                      - paragraph [ref=e140]:
+                        - strong [ref=e141]: "Objective:"
+                        - text: Verify single file upload works with validation
+                      - list [ref=e142]:
+                        - listitem [ref=e143]: Click "Choose File" button - verify file dialog opens
+                        - listitem [ref=e144]: Select valid file (PDF, JPG, PNG) - verify file name displays
+                        - listitem [ref=e145]: Click "Upload" - verify success message appears
+                        - listitem [ref=e146]: Try uploading invalid file type (.exe, .bat) - verify rejection
+                        - listitem [ref=e147]: Try uploading file > 5MB - verify size validation error
+                        - listitem [ref=e148]: Upload without selecting file - verify error message
+                      - paragraph [ref=e149]:
+                        - strong [ref=e150]: "Expected Result:"
+                        - text: Proper validation with clear feedback for all scenarios
+                  - generic [ref=e151]:
+                    - 'heading "TC029: Multiple File Upload Testing" [level=5] [ref=e152]'
+                    - generic [ref=e153]:
+                      - paragraph [ref=e154]:
+                        - strong [ref=e155]: "Objective:"
+                        - text: Verify multiple file selection and upload
+                      - list [ref=e156]:
+                        - listitem [ref=e157]: Click "Choose Files" - verify multiple selection is possible
+                        - listitem [ref=e158]: Select 2-3 valid files - verify all file names display
+                        - listitem [ref=e159]: Click "Upload All" - verify all files upload successfully
+                        - listitem [ref=e160]: Test removing individual files before upload
+                        - listitem [ref=e161]: Try uploading mix of valid/invalid files
+                        - listitem [ref=e162]: Test maximum file count limitation
+                      - paragraph [ref=e163]:
+                        - strong [ref=e164]: "Expected Result:"
+                        - text: Multiple files handled correctly with individual validation
+              - generic [ref=e165]:
+                - generic [ref=e166]:
+                  - text: 📥
+                  - heading "File Download Testing" [level=4] [ref=e167]
+                  - generic [ref=e168]: Test file download functionality and file formats
+                - generic [ref=e170]:
+                  - 'heading "TC030: Sample File Downloads" [level=5] [ref=e171]'
+                  - generic [ref=e172]:
+                    - paragraph [ref=e173]:
+                      - strong [ref=e174]: "Objective:"
+                      - text: Verify all sample file downloads work correctly
+                    - list [ref=e175]:
+                      - listitem [ref=e176]: Click "Download PDF" - verify PDF file downloads
+                      - listitem [ref=e177]: Click "Download CSV" - verify CSV file downloads
+                      - listitem [ref=e178]: Click "Download TXT" - verify TXT file downloads
+                      - listitem [ref=e179]: Click "Download JSON" - verify JSON file downloads
+                      - listitem [ref=e180]: Verify downloaded files have correct extensions
+                      - listitem [ref=e181]: Open downloaded files to verify content integrity
+                    - paragraph [ref=e182]:
+                      - strong [ref=e183]: "Expected Result:"
+                      - text: All file types download correctly with proper content
+              - generic [ref=e184]:
+                - generic [ref=e185]:
+                  - text: 🔍
+                  - heading "File Type and Size Validation" [level=4] [ref=e186]
+                  - generic [ref=e187]: Test file format restrictions and size limits
+                - generic [ref=e189]:
+                  - 'heading "TC031: File Validation Edge Cases" [level=5] [ref=e190]'
+                  - generic [ref=e191]:
+                    - paragraph [ref=e192]:
+                      - strong [ref=e193]: "Objective:"
+                      - text: Test boundary conditions and security validations
+                    - list [ref=e194]:
+                      - listitem [ref=e195]: Upload file with no extension - verify handling
+                      - listitem [ref=e196]: Upload file with multiple extensions (.pdf.exe) - verify rejection
+                      - listitem [ref=e197]: Upload empty file (0 bytes) - verify handling
+                      - listitem [ref=e198]: Upload file exactly at size limit - verify acceptance
+                      - listitem [ref=e199]: Upload file 1 byte over limit - verify rejection
+                      - listitem [ref=e200]: Test special characters in filename
+                    - paragraph [ref=e201]:
+                      - strong [ref=e202]: "Expected Result:"
+                      - text: Robust validation handles all edge cases securely
+              - generic [ref=e203]:
+                - generic [ref=e204]:
+                  - text: 🤖
+                  - heading "Automation Testing Scenarios" [level=4] [ref=e205]
+                  - generic [ref=e206]: Playwright-specific test cases for file operations
+                - generic [ref=e208]:
+                  - 'heading "TC032: File Operations Automation" [level=5] [ref=e209]'
+                  - generic [ref=e210]:
+                    - paragraph [ref=e211]:
+                      - strong [ref=e212]: "Objective:"
+                      - text: Practice automation of file upload/download operations
+                    - generic [ref=e213]:
+                      - heading "Key Automation Patterns:" [level=6] [ref=e214]
+                      - list [ref=e215]:
+                        - listitem [ref=e216]:
+                          - text: "File upload:"
+                          - code [ref=e217]: await page.setInputFiles('#fileInput', 'path/to/file.pdf')
+                        - listitem [ref=e218]:
+                          - text: "Multiple files:"
+                          - code [ref=e219]: await page.setInputFiles('#multiFileInput', ['file1.jpg', 'file2.png'])
+                        - listitem [ref=e220]:
+                          - text: "Download handling:"
+                          - code [ref=e221]: const download = await page.waitForEvent('download')
+                        - listitem [ref=e222]:
+                          - text: "Verify filename:"
+                          - code [ref=e223]: expect(download.suggestedFilename()).toBe('sample.pdf')
+                        - listitem [ref=e224]:
+                          - text: "Wait for upload:"
+                          - code [ref=e225]: await page.waitForSelector('.upload-success')
+                    - paragraph [ref=e226]:
+                      - strong [ref=e227]: "Expected Result:"
+                      - text: Successful automation of all file operations with proper assertions
+```

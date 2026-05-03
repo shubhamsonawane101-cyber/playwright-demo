@@ -1,0 +1,534 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - main [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Professional automation testing environment for hands-on practice
+        - generic [ref=e14]:
+          - generic [ref=e15]: 10 Practice Modules
+          - generic [ref=e16]: Real-world Scenarios
+          - generic [ref=e17]: Industry Standards
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🏦
+          - generic [ref=e21]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e22]'
+            - paragraph [ref=e23]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e24] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e29]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e30]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 📊
+              - generic [ref=e33]: Grid Forms
+            - generic [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 📝
+              - generic [ref=e36]: Form Practice
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 🪟
+              - generic [ref=e39]: Modals
+            - generic [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 🖼️
+              - generic [ref=e42]: Frames
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 📋
+              - generic [ref=e45]: Smart Table
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47]: 📁
+              - generic [ref=e48]: File Ops
+            - generic [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: 🔗
+              - generic [ref=e51]: API Testing
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 🌐
+              - generic [ref=e54]: Network Internals
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: 🎨
+              - generic [ref=e57]: UI Elements
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59]: 👤
+              - generic [ref=e60]: Shadow DOM
+            - generic [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 🔐
+              - generic [ref=e63]: Authentication
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: ⏱️
+              - generic [ref=e66]: Auto Waiting
+            - generic [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: 🧠
+              - generic [ref=e69]: Quiz
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - heading "Comprehensive Forms Practice" [level=2] [ref=e72]
+            - paragraph [ref=e73]: Practice with all form elements including text inputs, email, password, dropdowns, radio buttons, checkboxes, and validations. This section covers all common form scenarios for automation testing.
+            - generic [ref=e74]:
+              - text: 📝 Complete Form Practice - Test all automation scenarios
+              - generic [ref=e75]:
+                - heading "📋 Personal Information" [level=3] [ref=e76]
+                - generic [ref=e77]:
+                  - generic [ref=e78]:
+                    - generic [ref=e79]: First Name *
+                    - textbox "First Name *" [ref=e80]:
+                      - /placeholder: Enter first name (letters only)
+                      - text: Shubham
+                    - generic [ref=e81]: ✅ ✓ Valid first name
+                  - generic [ref=e82]:
+                    - generic [ref=e83]: Last Name *
+                    - textbox "Last Name *" [active] [ref=e84]:
+                      - /placeholder: Enter last name (letters only)
+                      - text: Sonawane
+                  - generic [ref=e85]:
+                    - generic [ref=e86]: Email *
+                    - textbox "Email *" [ref=e87]:
+                      - /placeholder: Enter email address
+                  - generic [ref=e88]:
+                    - generic [ref=e89]: Phone Number *
+                    - textbox "Phone Number *" [ref=e90]:
+                      - /placeholder: +1-555-123-4567 (digits only)
+                    - generic [ref=e91]: "Format: Use digits, spaces, hyphens, parentheses, or plus sign. Example: +1-555-123-4567"
+                  - generic [ref=e92]:
+                    - generic [ref=e93]: Date of Birth *
+                    - textbox "Date of Birth *" [ref=e94]
+                  - generic [ref=e95]:
+                    - generic [ref=e96]: Age (Optional)
+                    - spinbutton "Age (Optional)" [ref=e97]
+                    - generic [ref=e98]: Age must be between 18 and 100 years
+              - generic [ref=e99]:
+                - heading "📋 Address Information" [level=3] [ref=e100]
+                - generic [ref=e101]:
+                  - generic [ref=e102]:
+                    - generic [ref=e103]: Country *
+                    - combobox "Country *" [ref=e104]:
+                      - option "Select Country" [selected]
+                      - option "USA"
+                      - option "Canada"
+                      - option "India"
+                      - option "UK"
+                      - option "Australia"
+                      - option "Germany"
+                      - option "France"
+                      - option "Japan"
+                      - option "Brazil"
+                      - option "Mexico"
+                  - generic [ref=e105]:
+                    - generic [ref=e106]: City *
+                    - combobox "City *" [ref=e107]:
+                      - option "Select City" [selected]
+                      - option "New York"
+                      - option "Toronto"
+                      - option "Mumbai"
+                      - option "London"
+                      - option "Sydney"
+                      - option "Berlin"
+                      - option "Paris"
+                      - option "Tokyo"
+                      - option "São Paulo"
+                      - option "Mexico City"
+                  - generic [ref=e108]:
+                    - generic [ref=e109]: Address *
+                    - textbox "Address *" [ref=e110]:
+                      - /placeholder: Enter full address
+                  - generic [ref=e111]:
+                    - generic [ref=e112]: Zip Code *
+                    - textbox "Zip Code *" [ref=e113]:
+                      - /placeholder: "12345"
+              - generic [ref=e114]:
+                - heading "📋 Professional Information" [level=3] [ref=e115]
+                - generic [ref=e116]:
+                  - generic [ref=e117]:
+                    - generic [ref=e118]: Job Role *
+                    - combobox "Job Role *" [ref=e119]:
+                      - option "Select Job Role" [selected]
+                      - option "Software Engineer"
+                      - option "Frontend Developer"
+                      - option "Backend Developer"
+                      - option "Full Stack Developer"
+                      - option "DevOps Engineer"
+                      - option "QA Engineer"
+                      - option "Test Automation Engineer"
+                      - option "Product Manager"
+                      - option "UI/UX Designer"
+                      - option "Data Scientist"
+                  - generic [ref=e120]:
+                    - generic [ref=e121]: Company *
+                    - textbox "Company *" [ref=e122]:
+                      - /placeholder: Enter company name
+                  - generic [ref=e123]:
+                    - generic [ref=e124]: Expected Salary *
+                    - spinbutton "Expected Salary *" [ref=e125]
+              - generic [ref=e126]:
+                - heading "📋 Account Information" [level=3] [ref=e127]
+                - generic [ref=e128]:
+                  - generic [ref=e129]:
+                    - generic [ref=e130]: Username *
+                    - textbox "Username *" [ref=e131]:
+                      - /placeholder: Enter username (min 3 chars)
+                  - generic [ref=e132]:
+                    - generic [ref=e133]: Password *
+                    - textbox "Password *" [ref=e134]:
+                      - /placeholder: Enter password (min 6 chars)
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: Confirm Password *
+                    - textbox "Confirm Password *" [ref=e137]:
+                      - /placeholder: Confirm password
+              - generic [ref=e138]:
+                - heading "📋 Additional Information" [level=3] [ref=e139]
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - generic [ref=e142]: Website
+                    - textbox "Website" [ref=e143]:
+                      - /placeholder: https://yourwebsite.com
+                  - generic [ref=e144]:
+                    - generic [ref=e145]: LinkedIn Profile
+                    - textbox "LinkedIn Profile" [ref=e146]:
+                      - /placeholder: https://linkedin.com/in/yourprofile
+                  - generic [ref=e147]:
+                    - generic [ref=e148]: Skills
+                    - textbox "Skills" [ref=e149]:
+                      - /placeholder: JavaScript, TypeScript, Angular, React...
+                  - generic [ref=e150]:
+                    - generic [ref=e151]: Additional Comments
+                    - textbox "Additional Comments" [ref=e152]:
+                      - /placeholder: Any additional information...
+              - generic [ref=e153]:
+                - heading "📋 Preferences" [level=3] [ref=e154]
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - checkbox "Subscribe to newsletter" [ref=e157]
+                    - generic [ref=e158] [cursor=pointer]: Subscribe to newsletter
+                  - generic [ref=e159]:
+                    - checkbox "Enable email notifications" [ref=e160]
+                    - generic [ref=e161] [cursor=pointer]: Enable email notifications
+                  - generic [ref=e162]:
+                    - checkbox "I agree to the terms and conditions *" [ref=e163]
+                    - generic [ref=e164] [cursor=pointer]: I agree to the terms and conditions *
+              - generic [ref=e165]:
+                - heading "📋 Radio Buttons & Links Practice" [level=3] [ref=e166]
+                - generic [ref=e167]:
+                  - heading "Communication Preference" [level=4] [ref=e168]
+                  - generic [ref=e169]:
+                    - generic [ref=e170]:
+                      - radio "Email" [ref=e171] [cursor=pointer]
+                      - generic [ref=e172] [cursor=pointer]: Email
+                    - generic [ref=e173]:
+                      - radio "Phone" [ref=e174] [cursor=pointer]
+                      - generic [ref=e175] [cursor=pointer]: Phone
+                    - generic [ref=e176]:
+                      - radio "SMS" [ref=e177] [cursor=pointer]
+                      - generic [ref=e178] [cursor=pointer]: SMS
+                    - generic [ref=e179]:
+                      - radio "No Communication" [ref=e180] [cursor=pointer]
+                      - generic [ref=e181] [cursor=pointer]: No Communication
+                - generic [ref=e182]:
+                  - heading "Work Mode Preference" [level=4] [ref=e183]
+                  - generic [ref=e184]:
+                    - generic [ref=e185]:
+                      - radio "Remote Work" [ref=e186] [cursor=pointer]
+                      - generic [ref=e187] [cursor=pointer]: Remote Work
+                    - generic [ref=e188]:
+                      - radio "Hybrid Work" [ref=e189] [cursor=pointer]
+                      - generic [ref=e190] [cursor=pointer]: Hybrid Work
+                    - generic [ref=e191]:
+                      - radio "Office Work" [ref=e192] [cursor=pointer]
+                      - generic [ref=e193] [cursor=pointer]: Office Work
+                - generic [ref=e194]:
+                  - heading "Practice Links" [level=4] [ref=e195]
+                  - generic [ref=e196]:
+                    - generic [ref=e197]:
+                      - heading "External Links" [level=5] [ref=e198]
+                      - list [ref=e199]:
+                        - listitem [ref=e200]:
+                          - link "Playwright Documentation" [ref=e201] [cursor=pointer]:
+                            - /url: https://playwright.dev
+                        - listitem [ref=e202]:
+                          - link "Angular Framework" [ref=e203] [cursor=pointer]:
+                            - /url: https://angular.io
+                        - listitem [ref=e204]:
+                          - link "TypeScript Language" [ref=e205] [cursor=pointer]:
+                            - /url: https://www.typescriptlang.org
+                        - listitem [ref=e206]:
+                          - link "GitHub Repository" [ref=e207] [cursor=pointer]:
+                            - /url: https://github.com
+                    - generic [ref=e208]:
+                      - heading "Internal Navigation" [level=5] [ref=e209]
+                      - list [ref=e210]:
+                        - listitem [ref=e211]:
+                          - link "Scroll to Top" [ref=e212] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e213]:
+                          - link "Go to Forms Section" [ref=e214] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e215]:
+                          - link "Switch to Grid Layout" [ref=e216] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e217]:
+                          - link "Switch to Smart Table" [ref=e218] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e219]:
+                          - link "Switch to File Operations" [ref=e220] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                    - generic [ref=e221]:
+                      - heading "Action Links" [level=5] [ref=e222]
+                      - list [ref=e223]:
+                        - listitem [ref=e224]:
+                          - link "Fill Sample Data" [ref=e225] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e226]:
+                          - link "Clear Form" [ref=e227] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e228]:
+                          - link "Show Test Notification" [ref=e229] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e230]:
+                          - link "Send Test Email" [ref=e231] [cursor=pointer]:
+                            - /url: mailto:test@example.com
+                        - listitem [ref=e232]:
+                          - link "Call Phone Number" [ref=e233] [cursor=pointer]:
+                            - /url: tel:+1234567890
+                - generic [ref=e234]:
+                  - heading "Link States & Behaviors" [level=4] [ref=e235]
+                  - generic [ref=e236]:
+                    - generic [ref=e237]:
+                      - heading "Link States" [level=5] [ref=e238]
+                      - list [ref=e239]:
+                        - listitem [ref=e240]:
+                          - link "Normal Link" [ref=e241] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e242]:
+                          - link "Visited Link" [ref=e243] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e244]:
+                          - link "Hover Link" [ref=e245] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e246]:
+                          - link "Active Link" [ref=e247] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                        - listitem [ref=e248]:
+                          - link "Disabled Link" [ref=e249]:
+                            - /url: javascript:void(0)
+                    - generic [ref=e250]:
+                      - heading "Dynamic Links" [level=5] [ref=e251]
+                      - list [ref=e252]:
+                        - listitem [ref=e253]:
+                          - link "Form Valid Link ( Disabled )" [ref=e254] [cursor=pointer]:
+                            - /url: "#"
+                            - text: Form Valid Link (
+                            - generic [ref=e255]: Disabled
+                            - text: )
+                        - listitem [ref=e256]:
+                          - link "Toggle Link ( OFF )" [ref=e257] [cursor=pointer]:
+                            - /url: "#"
+                            - text: Toggle Link (
+                            - generic [ref=e258]: "OFF"
+                            - text: )
+                        - listitem [ref=e259]:
+                          - 'link "Click Counter: 0" [ref=e260] [cursor=pointer]':
+                            - /url: "#"
+                            - text: "Click Counter:"
+                            - generic [ref=e261]: "0"
+              - generic [ref=e262]:
+                - button "Submit Complete Form" [ref=e263] [cursor=pointer]
+                - button "Clear All" [ref=e264] [cursor=pointer]
+                - button "Fill Sample Data" [ref=e265] [cursor=pointer]
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - heading "🧪 Combined Forms - Testing Instructions" [level=3] [ref=e268]
+              - paragraph [ref=e269]: Advanced form validation testing with complex field types and dependencies
+            - generic [ref=e270]:
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - text: 📱
+                  - heading "Phone Number Validation Testing" [level=4] [ref=e273]
+                  - generic [ref=e274]: Test phone field accepts only valid formats and rejects invalid characters
+                - generic [ref=e275]:
+                  - generic [ref=e276]:
+                    - 'heading "TC009: Valid Phone Number Formats" [level=5] [ref=e277]'
+                    - generic [ref=e278]:
+                      - paragraph [ref=e279]:
+                        - strong [ref=e280]: "Objective:"
+                        - text: Verify phone field accepts various valid formats
+                      - list [ref=e281]:
+                        - listitem [ref=e282]: "Test: \"+1-555-123-4567\" ✅ Should be accepted"
+                        - listitem [ref=e283]: "Test: \"(555) 123-4567\" ✅ Should be accepted"
+                        - listitem [ref=e284]: "Test: \"555.123.4567\" ✅ Should be accepted"
+                        - listitem [ref=e285]: "Test: \"15551234567\" ✅ Should be accepted"
+                        - listitem [ref=e286]: "Test: \"+44 20 7946 0958\" ✅ Should be accepted (international)"
+                      - paragraph [ref=e287]:
+                        - strong [ref=e288]: "Expected Result:"
+                        - text: All valid formats accepted with green checkmark
+                  - generic [ref=e289]:
+                    - 'heading "TC010: Invalid Phone Number Rejection" [level=5] [ref=e290]'
+                    - generic [ref=e291]:
+                      - paragraph [ref=e292]:
+                        - strong [ref=e293]: "Objective:"
+                        - text: Verify phone field rejects alphabets and special characters
+                      - list [ref=e294]:
+                        - listitem [ref=e295]: "Test: \"555-CALL-NOW\" ❌ Should show error (contains letters)"
+                        - listitem [ref=e296]: "Test: \"555@123#4567\" ❌ Should show error (invalid special chars)"
+                        - listitem [ref=e297]: "Test: \"abc-def-ghij\" ❌ Should show error (all letters)"
+                        - listitem [ref=e298]: "Test: \"123\" ❌ Should show error (too short)"
+                        - listitem [ref=e299]: "Test: \"123456789012345678\" ❌ Should show error (too long)"
+                      - paragraph [ref=e300]:
+                        - strong [ref=e301]: "Expected Result:"
+                        - text: "Error message: \"Phone number can only contain digits, spaces, hyphens, parentheses, and plus sign\""
+              - generic [ref=e302]:
+                - generic [ref=e303]:
+                  - text: 🔒
+                  - heading "Password Strength Validation" [level=4] [ref=e304]
+                  - generic [ref=e305]: Test password meets security requirements
+                - generic [ref=e306]:
+                  - generic [ref=e307]:
+                    - 'heading "TC011: Password Requirements Testing" [level=5] [ref=e308]'
+                    - generic [ref=e309]:
+                      - paragraph [ref=e310]:
+                        - strong [ref=e311]: "Objective:"
+                        - text: Verify password meets all security criteria
+                      - list [ref=e312]:
+                        - listitem [ref=e313]: "Test: \"password\" ❌ Missing uppercase, numbers, special chars"
+                        - listitem [ref=e314]: "Test: \"Password\" ❌ Missing numbers, special chars"
+                        - listitem [ref=e315]: "Test: \"Password1\" ❌ Missing special chars"
+                        - listitem [ref=e316]: "Test: \"Password1!\" ✅ Meets all requirements"
+                        - listitem [ref=e317]: "Test: \"MySecure@Pass123\" ✅ Strong password"
+                      - paragraph [ref=e318]:
+                        - strong [ref=e319]: "Expected Result:"
+                        - text: Specific error messages for missing requirements, green checkmark for valid passwords
+                  - generic [ref=e320]:
+                    - 'heading "TC012: Password Confirmation Matching" [level=5] [ref=e321]'
+                    - generic [ref=e322]:
+                      - paragraph [ref=e323]:
+                        - strong [ref=e324]: "Objective:"
+                        - text: Verify password confirmation field validates matching
+                      - list [ref=e325]:
+                        - listitem [ref=e326]: "Enter password: \"MySecure@Pass123\""
+                        - listitem [ref=e327]: "Enter different confirmation: \"DifferentPass123!\""
+                        - listitem [ref=e328]: "Verify error: \"Passwords do not match\""
+                        - listitem [ref=e329]: Change confirmation to match password
+                        - listitem [ref=e330]: Verify green checkmark appears
+                      - paragraph [ref=e331]:
+                        - strong [ref=e332]: "Expected Result:"
+                        - text: Mismatch shows error, matching passwords show success
+              - generic [ref=e333]:
+                - generic [ref=e334]:
+                  - text: 🏠
+                  - heading "Address and ZIP Code Validation" [level=4] [ref=e335]
+                  - generic [ref=e336]: Test address fields and ZIP code format validation
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - 'heading "TC013: ZIP Code Format Validation" [level=5] [ref=e339]'
+                    - generic [ref=e340]:
+                      - paragraph [ref=e341]:
+                        - strong [ref=e342]: "Objective:"
+                        - text: Verify ZIP code accepts only valid US formats
+                      - list [ref=e343]:
+                        - listitem [ref=e344]: "Test: \"12345\" ✅ Valid 5-digit format"
+                        - listitem [ref=e345]: "Test: \"12345-6789\" ✅ Valid ZIP+4 format"
+                        - listitem [ref=e346]: "Test: \"1234\" ❌ Too short"
+                        - listitem [ref=e347]: "Test: \"ABCDE\" ❌ Contains letters"
+                        - listitem [ref=e348]: "Test: \"12345-678\" ❌ Invalid ZIP+4 format"
+                      - paragraph [ref=e349]:
+                        - strong [ref=e350]: "Expected Result:"
+                        - text: "Error message: \"ZIP code must be in format 12345 or 12345-6789\""
+                  - generic [ref=e351]:
+                    - 'heading "TC014: Address Length Validation" [level=5] [ref=e352]'
+                    - generic [ref=e353]:
+                      - paragraph [ref=e354]:
+                        - strong [ref=e355]: "Objective:"
+                        - text: Verify address requires minimum length
+                      - list [ref=e356]:
+                        - listitem [ref=e357]: "Enter short address: \"123 Main\" ❌ Should show error"
+                        - listitem [ref=e358]: "Enter valid address: \"123 Main Street, Apt 4B\" ✅ Should be accepted"
+                        - listitem [ref=e359]: Verify minimum 10 characters required
+                      - paragraph [ref=e360]:
+                        - strong [ref=e361]: "Expected Result:"
+                        - text: Error for short addresses, acceptance for detailed addresses
+              - generic [ref=e362]:
+                - generic [ref=e363]:
+                  - text: 💼
+                  - heading "Professional Information Validation" [level=4] [ref=e364]
+                  - generic [ref=e365]: Test salary, company, and professional field validation
+                - generic [ref=e366]:
+                  - generic [ref=e367]:
+                    - 'heading "TC015: Salary Validation Testing" [level=5] [ref=e368]'
+                    - generic [ref=e369]:
+                      - paragraph [ref=e370]:
+                        - strong [ref=e371]: "Objective:"
+                        - text: Verify salary field accepts only valid numbers
+                      - list [ref=e372]:
+                        - listitem [ref=e373]: "Test: \"50000\" ✅ Valid number"
+                        - listitem [ref=e374]: "Test: \"50000.50\" ✅ Valid decimal"
+                        - listitem [ref=e375]: "Test: \"-1000\" ❌ Negative number"
+                        - listitem [ref=e376]: "Test: \"fifty thousand\" ❌ Text instead of number"
+                        - listitem [ref=e377]: "Test: \"99999999999\" ❌ Unrealistically high"
+                      - paragraph [ref=e378]:
+                        - strong [ref=e379]: "Expected Result:"
+                        - text: Appropriate error messages for invalid salary formats
+                  - generic [ref=e380]:
+                    - 'heading "TC016: Username Validation Testing" [level=5] [ref=e381]'
+                    - generic [ref=e382]:
+                      - paragraph [ref=e383]:
+                        - strong [ref=e384]: "Objective:"
+                        - text: Verify username follows alphanumeric and underscore rules
+                      - list [ref=e385]:
+                        - listitem [ref=e386]: "Test: \"user123\" ✅ Valid alphanumeric"
+                        - listitem [ref=e387]: "Test: \"user_name_123\" ✅ Valid with underscores"
+                        - listitem [ref=e388]: "Test: \"user@domain\" ❌ Contains special characters"
+                        - listitem [ref=e389]: "Test: \"us\" ❌ Too short (minimum 3 characters)"
+                        - listitem [ref=e390]: "Test: \"a\".repeat(25) ❌ Too long (maximum 20 characters)"
+                      - paragraph [ref=e391]:
+                        - strong [ref=e392]: "Expected Result:"
+                        - text: "Error message: \"Username can only contain letters, numbers, and underscores\""
+              - generic [ref=e393]:
+                - generic [ref=e394]:
+                  - text: 📝
+                  - heading "Complete Form Submission Testing" [level=4] [ref=e395]
+                  - generic [ref=e396]: Test end-to-end form completion scenarios
+                - generic [ref=e397]:
+                  - generic [ref=e398]:
+                    - 'heading "TC017: Required Fields Enforcement" [level=5] [ref=e399]'
+                    - generic [ref=e400]:
+                      - paragraph [ref=e401]:
+                        - strong [ref=e402]: "Objective:"
+                        - text: Verify all required fields must be completed
+                      - list [ref=e403]:
+                        - listitem [ref=e404]: Fill all fields except Terms & Conditions checkbox
+                        - listitem [ref=e405]: Attempt to submit form
+                        - listitem [ref=e406]: "Verify error: \"You must accept the terms and conditions\""
+                        - listitem [ref=e407]: Check Terms & Conditions and resubmit
+                        - listitem [ref=e408]: Verify successful submission
+                      - paragraph [ref=e409]:
+                        - strong [ref=e410]: "Expected Result:"
+                        - text: Form submission blocked until all required fields are valid
+                  - generic [ref=e411]:
+                    - 'heading "TC018: Optional Fields Testing" [level=5] [ref=e412]'
+                    - generic [ref=e413]:
+                      - paragraph [ref=e414]:
+                        - strong [ref=e415]: "Objective:"
+                        - text: Verify optional fields work correctly
+                      - list [ref=e416]:
+                        - listitem [ref=e417]: Complete all required fields with valid data
+                        - listitem [ref=e418]: Leave optional fields (Website, LinkedIn, Skills) empty
+                        - listitem [ref=e419]: Submit form successfully
+                        - listitem [ref=e420]: "Test with valid optional data: \"https://example.com\""
+                        - listitem [ref=e421]: "Test with invalid optional data: \"not-a-url\""
+                      - paragraph [ref=e422]:
+                        - strong [ref=e423]: "Expected Result:"
+                        - text: Optional fields don't prevent submission when empty, but are validated when filled
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+```

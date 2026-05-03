@@ -1,0 +1,2 @@
+Verifying deletion of booking
+Booking with ID 2714 not found, deletion verified.

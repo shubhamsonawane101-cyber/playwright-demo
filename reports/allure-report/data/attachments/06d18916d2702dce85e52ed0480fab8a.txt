@@ -1,0 +1,12 @@
+{ token: '3b5b8c75f28e945' }
+{
+  bookingid: 3625,
+  booking: {
+    firstname: 'Lizzie',
+    lastname: 'Bechtelar',
+    totalprice: 186,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-03-07', checkout: '2026-03-14' },
+    additionalneeds: 'Breakfast'
+  }
+}

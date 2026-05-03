@@ -1,0 +1,12 @@
+{ token: '6521e7a8badbbe0' }
+{
+  bookingid: 2640,
+  booking: {
+    firstname: 'Connor',
+    lastname: 'Keeling',
+    totalprice: 396,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-03-07', checkout: '2026-03-14' },
+    additionalneeds: 'None'
+  }
+}

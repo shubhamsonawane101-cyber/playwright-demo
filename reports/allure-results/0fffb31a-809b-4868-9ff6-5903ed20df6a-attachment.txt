@@ -1,0 +1,19 @@
+RequestBody is {
+  firstname: 'Halie',
+  lastname: 'Breitenberg',
+  totalprice: 82,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+  additionalneeds: 'Breakfast'
+}
+ResponseBody is {
+  bookingid: 642,
+  booking: {
+    firstname: 'Halie',
+    lastname: 'Breitenberg',
+    totalprice: 82,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-04-26', checkout: '2026-05-01' },
+    additionalneeds: 'Breakfast'
+  }
+}

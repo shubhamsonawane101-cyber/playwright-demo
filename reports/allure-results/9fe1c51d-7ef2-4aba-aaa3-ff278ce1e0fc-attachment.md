@@ -1,0 +1,251 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to navigation" [ref=e4] [cursor=pointer]:
+        - /url: "#primary-navigation"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#site-footer"
+  - main [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e11]:
+        - heading "🎭 Playwright Practice Application" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Professional automation testing environment for hands-on practice
+        - generic [ref=e14]:
+          - generic [ref=e15]: 10 Practice Modules
+          - generic [ref=e16]: Real-world Scenarios
+          - generic [ref=e17]: Industry Standards
+        - generic [ref=e19]:
+          - generic [ref=e20]: 🏦
+          - generic [ref=e21]:
+            - 'heading "New: ZenetraBank Practice Application" [level=3] [ref=e22]'
+            - paragraph [ref=e23]: Complete banking automation testing with 8-step user flows
+          - link "Launch Banking App →" [ref=e24] [cursor=pointer]:
+            - /url: /practice-app/banking
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - heading "🎯 Practice Progress" [level=3] [ref=e29]
+            - text: Complete all modules to master automation testing
+          - generic [ref=e30]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 📊
+              - generic [ref=e33]: Grid Forms
+            - generic [ref=e34] [cursor=pointer]:
+              - generic [ref=e35]: 📝
+              - generic [ref=e36]: Form Practice
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 🪟
+              - generic [ref=e39]: Modals
+            - generic [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 🖼️
+              - generic [ref=e42]: Frames
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e44]: 📋
+              - generic [ref=e45]: Smart Table
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47]: 📁
+              - generic [ref=e48]: File Ops
+            - generic [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: 🔗
+              - generic [ref=e51]: API Testing
+            - generic [ref=e52] [cursor=pointer]:
+              - generic [ref=e53]: 🌐
+              - generic [ref=e54]: Network Internals
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56]: 🎨
+              - generic [ref=e57]: UI Elements
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e59]: 👤
+              - generic [ref=e60]: Shadow DOM
+            - generic [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: 🔐
+              - generic [ref=e63]: Authentication
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: ⏱️
+              - generic [ref=e66]: Auto Waiting
+            - generic [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: 🧠
+              - generic [ref=e69]: Quiz
+            - generic [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 🎭
+              - generic [ref=e72]: Dynamic UI
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 👥
+              - generic [ref=e75]: Role Access
+            - generic [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: 🌍
+              - generic [ref=e78]: Localization
+            - generic [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: ♿
+              - generic [ref=e81]: Accessibility
+            - generic [ref=e82] [cursor=pointer]:
+              - generic [ref=e83]: 📸
+              - generic [ref=e84]: Visual Tests
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: ⚠️
+              - generic [ref=e87]: Error Handling
+        - generic [ref=e89]:
+          - heading "Modal & Overlays" [level=2] [ref=e90]
+          - paragraph [ref=e91]: Practice with interactive modal dialogs, windows, popovers, notifications, and tooltips.
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - heading "📋 Dialog" [level=3] [ref=e94]
+              - paragraph [ref=e95]: Test modal dialog interactions with confirmation and cancellation.
+              - button "Open Dialog" [active] [ref=e97] [cursor=pointer]
+            - generic [ref=e98]:
+              - heading "🪟 Window" [level=3] [ref=e99]
+              - paragraph [ref=e100]: Practice with larger modal windows for complex content.
+              - button "Open Window" [ref=e102] [cursor=pointer]
+            - generic [ref=e103]:
+              - heading "💬 Popover" [level=3] [ref=e104]
+              - paragraph [ref=e105]: Test popover interactions and positioning.
+              - button "Show Popover" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]: Show
+                - text: Popover
+            - generic [ref=e109]:
+              - heading "🔔 Toastr Notifications" [level=3] [ref=e110]
+              - paragraph [ref=e111]: Practice with different types of toast notifications.
+              - generic [ref=e112]:
+                - button "Success Toastr" [ref=e113] [cursor=pointer]
+                - button "Error Toastr" [ref=e114] [cursor=pointer]
+                - button "Warning Toastr" [ref=e115] [cursor=pointer]
+                - button "Info Toastr" [ref=e116] [cursor=pointer]
+            - generic [ref=e117]:
+              - heading "💡 Tooltip" [level=3] [ref=e118]
+              - paragraph [ref=e119]: Test tooltip hover and click interactions.
+              - button "Hover or Click for Tooltip" [ref=e122] [cursor=pointer]
+            - generic [ref=e123]:
+              - heading "🆕 New Tab Handling" [level=3] [ref=e124]
+              - paragraph [ref=e125]: Practice handling new tabs and windows in Playwright automation.
+              - generic [ref=e126]:
+                - button "Open New Tab" [ref=e127] [cursor=pointer]
+                - button "Open New Window" [ref=e128] [cursor=pointer]
+                - button "Open External Site" [ref=e129] [cursor=pointer]
+            - generic [ref=e130]:
+              - heading "⚠️ JavaScript Alerts" [level=3] [ref=e131]
+              - paragraph [ref=e132]: Test different JavaScript alert types that are challenging to locate (for teaching purposes).
+              - generic [ref=e133]:
+                - button "Simple Alert" [ref=e134] [cursor=pointer]
+                - button "Confirm Dialog" [ref=e135] [cursor=pointer]
+                - button "Prompt Dialog" [ref=e136] [cursor=pointer]
+                - button "Hidden Alert (Hard to Locate)" [ref=e137] [cursor=pointer]
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - heading "Confirmation Dialog" [level=3] [ref=e141]
+            - button "×" [ref=e142] [cursor=pointer]
+          - generic [ref=e143]:
+            - paragraph [ref=e144]: Are you sure you want to perform this action? This is a confirmation dialog for automation testing.
+            - generic [ref=e145]: ⚠️
+          - generic [ref=e146]:
+            - button "Cancel" [ref=e147] [cursor=pointer]
+            - button "Confirm" [ref=e148] [cursor=pointer]
+        - option "Choose option..." [selected]
+        - option "Option 1"
+        - option "Option 2"
+        - option "Option 3"
+        - generic [ref=e150]:
+          - generic [ref=e151]:
+            - heading "🧪 Modal & Overlays - Testing Instructions" [level=3] [ref=e152]
+            - paragraph [ref=e153]: Test interactive UI components and overlay behaviors
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - text: 🪟
+                - heading "Modal Dialog Testing" [level=4] [ref=e157]
+                - generic [ref=e158]: Test modal opening, closing, and interaction behaviors
+              - generic [ref=e160]:
+                - 'heading "TC019: Modal Open/Close Operations" [level=5] [ref=e161]'
+                - generic [ref=e162]:
+                  - paragraph [ref=e163]:
+                    - strong [ref=e164]: "Objective:"
+                    - text: Verify modal dialog opens and closes correctly
+                  - list [ref=e165]:
+                    - listitem [ref=e166]: Click "Show Dialog" button
+                    - listitem [ref=e167]: Verify modal appears with overlay
+                    - listitem [ref=e168]: Verify background is dimmed/disabled
+                    - listitem [ref=e169]: Click "Close" button in modal
+                    - listitem [ref=e170]: Verify modal disappears
+                    - listitem [ref=e171]: Test backdrop click (click outside modal) closes dialog
+                    - listitem [ref=e172]: Test Escape key closes modal
+                  - paragraph [ref=e173]:
+                    - strong [ref=e174]: "Expected Result:"
+                    - text: Modal opens/closes properly with all interaction methods
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - text: 🔔
+                - heading "Notification System Testing" [level=4] [ref=e177]
+                - generic [ref=e178]: Test notification display, timing, and dismissal
+              - generic [ref=e180]:
+                - 'heading "TC020: Notification Types and Behavior" [level=5] [ref=e181]'
+                - generic [ref=e182]:
+                  - paragraph [ref=e183]:
+                    - strong [ref=e184]: "Objective:"
+                    - text: Verify different notification types work correctly
+                  - list [ref=e185]:
+                    - listitem [ref=e186]: Click "Show Success" - verify green notification appears
+                    - listitem [ref=e187]: Click "Show Error" - verify red notification appears
+                    - listitem [ref=e188]: Click "Show Warning" - verify yellow notification appears
+                    - listitem [ref=e189]: Click "Show Info" - verify blue notification appears
+                    - listitem [ref=e190]: Test manual close button on each notification
+                    - listitem [ref=e191]: Test auto-dismiss after 3 seconds
+                  - paragraph [ref=e192]:
+                    - strong [ref=e193]: "Expected Result:"
+                    - text: Correct colors, timing, and dismissal for all notification types
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - text: 💭
+                - heading "Tooltip and Popover Testing" [level=4] [ref=e196]
+                - generic [ref=e197]: Test hover and click-triggered overlay elements
+              - generic [ref=e199]:
+                - 'heading "TC021: Hover and Click Interactions" [level=5] [ref=e200]'
+                - generic [ref=e201]:
+                  - paragraph [ref=e202]:
+                    - strong [ref=e203]: "Objective:"
+                    - text: Verify tooltip and popover trigger correctly
+                  - list [ref=e204]:
+                    - listitem [ref=e205]: Hover over "Show Tooltip" button - verify tooltip appears
+                    - listitem [ref=e206]: Move mouse away - verify tooltip disappears
+                    - listitem [ref=e207]: Click "Toggle Popover" - verify popover appears
+                    - listitem [ref=e208]: Click button again - verify popover disappears
+                    - listitem [ref=e209]: Test popover positioning (doesn't go off-screen)
+                  - paragraph [ref=e210]:
+                    - strong [ref=e211]: "Expected Result:"
+                    - text: Proper trigger behavior and positioning for all overlay elements
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - text: 🤖
+                - heading "Automation Testing Scenarios" [level=4] [ref=e214]
+                - generic [ref=e215]: Playwright-specific test cases for overlay elements
+              - generic [ref=e217]:
+                - 'heading "TC022: Modal Automation Testing" [level=5] [ref=e218]'
+                - generic [ref=e219]:
+                  - paragraph [ref=e220]:
+                    - strong [ref=e221]: "Objective:"
+                    - text: Practice automation of modal interactions
+                  - generic [ref=e222]:
+                    - heading "Key Automation Patterns:" [level=6] [ref=e223]
+                    - list [ref=e224]:
+                      - listitem [ref=e225]:
+                        - text: "Wait for modal:"
+                        - code [ref=e226]: "await page.waitForSelector('.modal', { state: 'visible' })"
+                      - listitem [ref=e227]:
+                        - text: "Handle backdrop click:"
+                        - code [ref=e228]: await page.locator('.modal-backdrop').click()
+                      - listitem [ref=e229]:
+                        - text: "Wait for element to disappear:"
+                        - code [ref=e230]: "await page.waitForSelector('.modal', { state: 'hidden' })"
+                      - listitem [ref=e231]:
+                        - text: "Test notifications:"
+                        - code [ref=e232]: await page.waitForSelector('.toastr.success')
+                      - listitem [ref=e233]:
+                        - text: "Hover for tooltip:"
+                        - code [ref=e234]: await page.hover('[data-testid="tooltipTrigger"]')
+                  - paragraph [ref=e235]:
+                    - strong [ref=e236]: "Expected Result:"
+                    - text: Successful automation of all modal and overlay interactions
+```
