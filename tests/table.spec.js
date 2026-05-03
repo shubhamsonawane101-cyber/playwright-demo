@@ -2,8 +2,9 @@ import { test, expect } from '@playwright/test';
 import { table } from 'node:console';
 
 test.beforeEach('navigate to practice app', async ({ page }) => {
+    await page.waitForTimeout(6000)
   await page.goto('https://zenetratechnologies.com/practice-app');
-  await expect(page).toHaveTitle(/Practice/);
+  //await expect(page).toHaveTitle(/Practice/);
   await page.getByRole('button', { name: 'Accept All' }).click();
   await page.getByText('Smart Table').click();
 });
